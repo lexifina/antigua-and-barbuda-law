@@ -1,0 +1,12 @@
+3. Any person being the registered proprietor of a Application for
+registration.
+trade mark in the United Kingdom by virtue of an entry
+in the register of trade marks kept under the Trade Marks f.8;:
+GeO.
+Act, 1938, or any Act amending or substituted for that Act,
+or any person deriving title from such registered proprietor
+by assignment or other mode of transfer, may apply at any
+time during the existence of the registration in the United
+Kingdom to have such trade mark registered in Antigua and
+Barbuda in respect of some or all of the goods comprised
+in the United Kingdom registration.

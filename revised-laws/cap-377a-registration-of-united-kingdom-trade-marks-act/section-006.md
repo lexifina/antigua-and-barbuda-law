@@ -1,0 +1,6 @@
+6. Subject to the provisions of this Act, a registered
+proprietor shall have in Antigua and Barbuda such privileges
+and rights in the use of the trade mark in respect of the goods
+entered in the register as mutatis mutandis would be conferred
+on him by the law for the time being in force in the United
+Kingdom.
