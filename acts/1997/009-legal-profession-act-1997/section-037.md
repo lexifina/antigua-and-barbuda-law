@@ -1,0 +1,4 @@
+37. An attorney-at-law shall endeavour always to maintain his position as an
+advocate and shall not either in argument to the court or in address to the jury assert
+his personal belief in his client's innocence or in the justice of his cause or his
+personal knowledge as to any of the facts involved in the matter under investigation.
