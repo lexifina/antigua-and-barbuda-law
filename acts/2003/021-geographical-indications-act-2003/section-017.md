@@ -1,0 +1,8 @@
+17. The Registrar shall, on his own motion or at the request of
+an interested party, refuse or invalidate the registration of a
+trademark which contains or consists of a geographical indication
+with respect to goods not originating in the temtory indicated, if
+use of the indication in the trademark for such goods in Antigua
+and Barbuda is of such a nature as to mislead the public as to the
+true place of origin.
+Marks conflicting
