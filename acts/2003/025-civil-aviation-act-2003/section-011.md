@@ -1,0 +1,15 @@
+11. (1) Without limiting subsection 10 (4) where the Direc-
+Director General
+tor General believes, on reasonable grounds, that safety is be-
+may issue
+ing or is likely to be compromised, the Director General may,
+directives.
+by publication in the Gazette, issue directives in respect of the
+safety of aircraft, persons or property carried therein, or the
+safety, efficiency or regularity of air navigation.
+(2) A directive issued pursuant to subsection (1) shali have
+the effect of a regulation made under this Act and shall be in
+such form as the Minister specifies by regulation.
+
+BARBUDA
+Director General
