@@ -1,4 +1,6 @@
-3. The Director-General shall have the authority and responsibility far
-transmitting directives of the Authority on joint foreign policy matters to heads
-of overseas diplomatic and other missions established by the Organisation. He
-shall take precedence in matters of protocol over the heads of such missions.
+3. Notwithstanding that a territory or group of territories listed in
+Paragraph 1 of this Article is not a sovereign independent State, the Heads of
+Government of the Member States of the Organisation (hereinafter referred to
+as 'The Authority') may by a unanimous decision admit such territory or group
+of territories as a full member of the Organisation and such territory or group
+of territories shall thereby qualify as a Member State under this Treaty.
