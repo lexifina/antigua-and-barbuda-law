@@ -1,0 +1,8 @@
+13.
+Notice of every receiving order, stating the name,
+address and description of the debtor, the date of the order,
+and the date of the petition, shall be gazetted and advertised
+in the prescribed manner.
+Proceedings Consequent on Order
+First and other
+meetings of

@@ -1,0 +1,28 @@
+38. (1) Where at the time of the presentation of the
+in case of
+apprenticeship.
+bankruptcy petition any person is apprenticed or is an articled
+clerk to the bankrupt, the adjudication of bankruptcy shall,
+if either the bankrupt or apprentice or clerk give notice in
+writing to the trustee to that effect, be a complete discharge
+of the indenture of apprenticeship or articles of agreement;
+
+3 5
+and if any money has been paid by or on behalf of the
+apprentice or clerk to the bankrupt as a fee, the trustee may,
+on the application of the apprentice or clerk, or of some per-
+son on his behalf, pay such sum as the trustee, subject to
+an appeal to the Court, thinks reasonable, out of the
+bankrupt's property, to or for the use of the apprentice or
+clerk, regard being had to the amount paid by him or on
+his behalf, and to the time during which he served with the
+bankrupt under the indenture or articles before the com-
+mencement of the bankruptcy, and to the other circumstances
+of the case.
+(2) Where it appears expedient to a trustee, he may,
+on the application of any apprentice or articled clerk to the
+bankrupt, or any person acting on behalf of such apprentice
+or articled clerk, instead of acting under the preceding pro-
+visions of this section, transfer the indenture of apprenticeship
+or articles of agreement to some other person.
+Property Available for Payment of Debts

@@ -1,0 +1,9 @@
+107. Any two or more persons, being partners, or Proceedings in
+partnership
+any person carrying on business under a partnership name,
+may take proceedings or be proceeded against under this
+Act in the name of the firm, but in such case the Court may,
+on application by any person interested, order the names
+of the persons who are partners in such firm or the name
+of such person to be disclosed in such manner, and verified
+on oath, or otherwise as the Court may direct.
