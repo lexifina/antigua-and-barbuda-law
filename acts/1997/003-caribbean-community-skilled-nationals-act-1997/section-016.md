@@ -1,0 +1,24 @@
+16. (1) A person commits an offence who, for the purpose of
+Offences.
+procuring a certificate under Schedule 11, or for the purpose of
+seeking permission under section 4(1) or section 5(1), makes any
+statement which that person knows to be false in a material
+particular or recklessly makes any statement which is false in a
+material particular.
+(2) Conviction of an offence under this section renders a
+certificate under Schedule I1 liable to cancellation at the discretion
+of the Minister.
+(3) Where a certificate has been cancelled under 16 (2), any
+person who uses the certificate, knowing that it has been
+cancelled, commits an offence.
+(4) Where a certificate under section 5 (2) (b) has been
+cancelled by the Government of the qualifying Caribbean
+Community state which issued the certificate, any person who
+uses that certificate, knowing that it has been cancelled, commits
+an offence.
+(5) Conviction of an offence under this section renders a
+permission under section 4 (1) or section 5 (1) revocable at the
+discretion of the Minister.
+(6) Conviction of an offence under this section disentitles the
+person convicted from the right to the permission under section
+4 (1) or section 5 (1).
