@@ -1,0 +1,21 @@
+52. (1) When a bill is accepted generally, present- F$;a;Jsholder
+ment for payment is not necessary in order to render the drawee
+acceptor liable.
+acceptor.
+(2) When by the terms of a qualified acceptance present-
+ment for payment is required, the acceptor, in the absence
+
+3 0
+of an express stipulation to that effect, is not discharged by
+the omission to present the bill for payment on the day that
+it matures.
+(3) In order to render the acceptor of a bill liable it
+is not necessary to protest it, or that notice of dishonour
+should be given to him.
+(4) Where the holder of a bill presents it for payment,
+he shall exhibit the bill to the person from whom he demands
+payment, and when a bill is paid, the holder shall forthwith
+deliver it up to the party paying it.
+Liabilities Of Parties
+Funds in hands
+of drawee.
