@@ -1,0 +1,9 @@
+38. Any notice required or authorised by this Act to
+notices.
+be given to any person may be sent by registered post in
+a letter addressed to him at his last or usual place of abode,
+or in the case of the holder of a Firearm Dealer's Licence
+or a Gunsmith's Licence at any place or premises in respect
+of which the Licence is issued.
+Forfeiture and
+disposal by

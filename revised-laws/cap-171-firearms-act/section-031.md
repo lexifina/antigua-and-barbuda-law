@@ -1,0 +1,39 @@
+31. ( 1 ) A Magistrate on being satisfied by informa- Search warrants.
+tion on oath that there is reasonable ground for suspecting
+that an offence under this Act has been, is being, or is about
+to be committed, may grant a search warrant authorising
+any police officer named therein with the assistance of such
+other persons as he may require-
+
+(a) to enter at any time any premises or place
+named in the warrant, if necessary by force, and to
+search the premises or place and every person found
+therein; and
+(b) to seize any firearm or ammunition which he
+may find on the premises or in the place, or on any
+such person, in respect of which or in connection with
+which he has reasonable grounds for suspecting that an
+offence under this Act has been, is being, or is about
+to be committed and to retain such firearm or ammuni-
+tion for so long as may be necessary for the purpose
+of any investigation in relation thereto, and where such
+investigation results in legal proceedings against any per-
+son for any such offence, until such legal proceedings
+are finally determined.
+(2) Where firearms or ammunition are found on the
+premises, the police officer making the search may arrest
+without warrant any person found on the premises or in the
+place whom he has reason to believe to be guilty of an offence
+under this Act other than an offence against section 29.
+(3) Every person who hinders or molests or interferes
+with any police officer or other person referred to in subsec-
+tion (I), doing anything that he is authorised by subsection
+(1) to do or prevents or attempts to prevent any police officer
+or other such person from doing any such thing, is guilty
+of an offence and liable on summary conviction to a fine
+of ten thousand dollars or to imprisonment for two years
+or to both such fine and imprisonment.
+Part IV
+Importation of Firearms, Etc.
+Restriction on
+importation,
