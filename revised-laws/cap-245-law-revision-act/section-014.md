@@ -1,0 +1,5 @@
+14.
+No written law omitted from the Laws, under
+the authority of this Act or otherwise, shall be deemed to
+be without force and validity by reason only of the fact that
+it is so omitted.
