@@ -1,0 +1,10 @@
+5. No person who is employed as an examiner, super-
+personnel of
+Council.
+visor or invigilator shall in connection with an examination
+held by the Council prior to or during that examination,
+knowingly or recklessly disclose to any unauthorised person
+the contents of such examination paper, draft examination
+paper or paper containing instructions.
+Entering
+examination after
