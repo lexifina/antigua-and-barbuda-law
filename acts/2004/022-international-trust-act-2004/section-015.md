@@ -1,0 +1,12 @@
+15. (1) A person who derives a profit from a breach of trust,
+shall be deemed to be a trustee of the profit or property, unless
+constructive
+he derives or obtains it in good faith and without actual,
+trusts.
+constructive or implied notice of the breach of trust.
+(2) A person who becomes a trustee by virtue of sub-section
+(1) shall deliver up the profit or property to the person properly
+entitled to it.
+(3) This section does not exclude any other circumstance in
+which a constructive trust may arise.
+Tracing trust

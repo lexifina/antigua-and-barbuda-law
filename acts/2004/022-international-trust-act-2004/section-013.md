@@ -1,0 +1,13 @@
+13. (1) Without prejudice to any power of the Court and
+Termination by
+notwithstanding the terms of the international trust, where all
+beneficiaries.
+beneficiaries are in existence and have been ascertained, and
+none is a person under legal disability or a minor, and all
+beneficiaries are in agreement so to do, they may require the
+trustee to terminate the trust and distribute the trust property as
+the beneficiaries direct.
+(2) A beneficiary of an interest under a protective or
+spendthrift trust may not enter into such an agreement as is
+referred to in sub-section (1).
+PART 4-BREACHOFTRUST
