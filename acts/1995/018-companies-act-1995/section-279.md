@@ -1,0 +1,5 @@
+279. No term of a trust deed or of any agreement between a
+NO exculpation.
+trustee and the holders of debentures issued thereunder, or
+between the trustee and the issuer or guarantor, operates to relieve
+a trustee from the duties imposed upon him by section 277.

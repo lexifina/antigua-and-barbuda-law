@@ -1,0 +1,7 @@
+233. The court may allow a reasonable rate of interest on the
+amount payable to each dissenting shareholder, from the date the
+action approved by the resolution is effective until the date of
+payment by the company.
+
+The Companies Act, 1995
+BARBUDA

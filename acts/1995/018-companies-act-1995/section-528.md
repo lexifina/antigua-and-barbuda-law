@@ -1,0 +1,4 @@
+528. Subject to subsection (2) of section 10, a company that N-
+offence.
+contravenes section 10 is guilty of an offence and liable on
+summary conviction to a fine of $5,000.

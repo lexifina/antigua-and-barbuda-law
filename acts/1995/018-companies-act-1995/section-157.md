@@ -1,0 +1,5 @@
+157. The main purposes of sections 158 to 161 are to secure that Purposes of sections
+only persons who are properly supervised and appropriately
+qualified are appointed auditors of companies, and that audits by
+persons so appointed are carried out properly and with integrity
+and with a proper degree of independence.

@@ -1,0 +1,34 @@
+98. (1) A director who is present at a meeting of the directors
+lutions.
+or of a committee of directors consents to any resolution passed
+or action taken at that meeting, unless
+(a) he requests that his dissent be or his dissent is entered
+in the minutes of the meeting,
+(b) he sends his written dissent to the secretary of the
+meeting before the meeting is adjourned, or
+(c) he sends his dissent by registered post or delivers it
+to the registered office of the company immediately
+after the meeting is adjourned.
+s
+(2) A director who votes for, or consents to, a resolution may not
+dissent under subsection (1).
+(3) A director who was not present at a meeting at which a
+resolution was passed or action taken is presumed to have
+consented thereto unless, within 7 days after he becomes aware
+of the resolution, he
+(a) causes his dissent to be placed with the minutes of the
+meeting, or
+
+BARBUDA
+(b) sends his dissent by registeredpostordelivers it to the
+registered o f f ~ e
+of the company.
+(4) A director is not liable under section 85,86 or 97 if he relies
+in good faith upon
+(a)
+financial statements of the company represented to
+him by an officer of the company, or
+(b) areport of an attorney-at-law, accountant, engineer,
+appraiser or other person whose profession lends
+credibility to a statement made by him.
+Indemnities

@@ -1,0 +1,6 @@
+121. A company or any person claiming to be aggrieved by a
+Right to onit pro-
+proposal submitted to the company may apply to the court for an POSa1.
+order permitting the company to omit the proposal from its
+management proxy circular; and the court may, if it is satisfied
+that section 117 applies, make such order as it thinks fit.

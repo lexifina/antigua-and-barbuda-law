@@ -1,0 +1,30 @@
+133. (1) A company or a shareholder or director thereof may
+COW review
+apply to the court to determine any controversy with respect to an
+controversy.
+election or appointment of a director or auditor of the company.
+(2)
+Upon an application made under this section, the court
+may make any order it thinks fit including,
+(a) an order restraining a director or auditor whose
+election or appointment is challenged from acting,
+pending determination of the dispute;
+(b) an order declaring the result of the disputed election
+or appointment;
+(c) an order requiring anew election or appointment, and
+including in the order directions for the management
+of the business andaffairs of the company until anew
+election is held, or appointment made; and
+
+BARBUDA
+Poling agreement.
+Unanimous share-
+holder agreement.
+Extraordinary
+transaction.
+54
+The Companies Act, 1995.
+No. 18 of 1995.
+(d) an order determining the voting rights of sharehold-
+ers and of persons claiming to own shares.
+Shareholder Agreements

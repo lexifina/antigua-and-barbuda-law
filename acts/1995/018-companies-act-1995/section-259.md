@@ -1,0 +1,15 @@
+259. (1) A company shall endorse on every debenture issued by
+Endorsement
+it
+on debenture.
+
+BARBUDA
+(a) a copy of the certificate of registration of any charge
+related to the debenture; or
+(b) a statement that the registration of a charge related to
+the debenture has been effected and the date of the
+.registration.
+(2) Subsection (1) does not apply to a debenture issued by a
+company before the charge was created in relation to the deben-
+ture.
+\at~dact~on
