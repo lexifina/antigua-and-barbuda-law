@@ -1,1 +1,14 @@
-3. Persons liable to be returned.
+3. Subject to the provisions of this Act, a person found
+in Antigua and Barbuda who is accused of a relevant offence
+in any other country being-
+(a) the United Kingdom; or
+(6) a Commonwealth country designated for the
+purposes of this section under section 4(1) of this Act,
+or the Republic of Ireland; or
+(c) a United Kingdom dependency as defined by
+section 4 (2) of this Act,
+or who is alleged to be unlawfully at large after conviction
+of such an offence in any such country, may be arrested and
+returned to that country as provided by this Act.
+Designated
+Commonwealth
