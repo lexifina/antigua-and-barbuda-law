@@ -1,0 +1,7 @@
+16. For the purposes of enabling the RSS to exercise more
+Arrest.
+effectively the powers conferred upon it by this Act, service
+personnel seconded to headquarters or mobilised for duty or training
+under joint RSS command may arrest other service personnel so
+seconded or mobilised without regard to the Member State of origin
+of the parties involved.

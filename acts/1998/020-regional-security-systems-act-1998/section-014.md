@@ -1,0 +1,11 @@
+14. Any military member or any dependant who is detained in
+custody
+(a) in pursuance of a sentence mentioned in section 13,
+(b) pending the determination by a service court of a
+charge brought against him, or
+(c)
+pending his repatriation to his home State,
+shall, for the purposes of any legal proceedings within Antigua and
+Barbuda, be deemed to be in lawful custody.
+
+The Regional Security Systems Act, 1998. 5
