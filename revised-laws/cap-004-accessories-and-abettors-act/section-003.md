@@ -1,0 +1,12 @@
+3. Whosoever shall counsel, procure, or command any
+other person to commit any felony, whether the same be
+a felony at common law or by virtue of any Act, shall be
+guilty of felony, and may be indicted and convicted, either
+as an accessory before the fact to the principal felony, together
+with the principal felon, or after the conviction of the prin-
+cipal felon; or may be indicted and convicted of a substan-
+tive felony whether the principal felon shall, or shall not,
+have been previously convicted, or shall, or shall not, be
+amenable to justice, and may thereupon be punished in the
+same manner as any accessory before the fact to the same
+felony, if convicted as an accessory, may be punished.
