@@ -1,0 +1,1 @@
+5. Manner and particulars of registration.
