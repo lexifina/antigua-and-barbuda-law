@@ -1,0 +1,1 @@
+30. Offence to attempt to break up public meeting.
