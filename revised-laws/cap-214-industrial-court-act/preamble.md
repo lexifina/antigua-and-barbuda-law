@@ -1,0 +1,5 @@
+CHAPTER 214
+THE INDUSTRIAL COURT ACT
+Arrangement of Sections
+Section
+PRELIMINARY
