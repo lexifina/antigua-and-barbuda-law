@@ -1,0 +1,16 @@
+8. The Governor-General may by Order designate
+disciplinary
+any State for the purposes of this section; and where a State
+offences.
+is so designated, a member of the crew of a ship belonging
+to that State who is detained in custody on board for a
+disciplinary offence shall not be deemed to be unlawfully
+detained unless
+(a) his detention is unlawful under the law of that
+State or the conditions of detention are inhumane or
+unjustifiably severe; or
+
+(b) there is reasonable cause for believing that his
+life or liberty will be endangered for reasons of race,
+nationality, political opinion, or religion, in any coun-
+try to which the ship is likely to go.
