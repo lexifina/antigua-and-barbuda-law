@@ -26,3 +26,22 @@ Act binds the Crown.
 SCHEDULE.
 CONSTITUTION AND PROCEDURE
 O F THE BOARD
+1. Constitution of the Board.
+2. Chairman.
+3. Acting appointments.
+4. Resignation.
+5. Revocation of appointment.
+
+6. Filling of vacancies.
+7. Publication of membership in the Gazette.
+8. Seal.
+9 . Meetings.
+10. Committees.
+11. Protection of members.
+
+- --
+ARCHITECTS (REGISTRATION)
+AN ACT to provide for the registration and discipline of
+architects and for connected purposes.
+(1st February, 1987)
+3811986.
