@@ -1,0 +1,16 @@
+33. Nothing in this Act contained shall authorize an
+stock.
+increase of the capital or of the annual charge on any loan,
+except-
+
+(a) when securities exchanged for stock bear a rate
+of interest not less than the stock, an additional amount
+of stock may be created and issued to make up the dif-
+ference in saleable value between the securities and the
+stock;
+(b) in the case of the conversion of securities into
+stock the Crown Agents shall issue such an amount of
+stock as may be required to defray the stamp duties and
+all other expenses incidental to the conversion;
+(c) in accordance with such terms and conditions
+as may be prescribed under paragraph (a) of section 32.
