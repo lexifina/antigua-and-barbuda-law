@@ -1,0 +1,7 @@
+25. Every police station shall be deemed to be a lock-
+up house for the temporary confinement of persons charged
+with offences, in which such persons may be received and
+detained according to law. In all such stations there shall
+be provided some secure place of confinement.
+Persons in
+custody without
