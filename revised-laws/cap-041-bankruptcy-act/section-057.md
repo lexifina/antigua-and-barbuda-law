@@ -1,0 +1,21 @@
+57. When the trustee has realized all the property of
+dividend.
+the bankrupt, or so much thereof as can, in the joint opi-
+nion of himself and of the committee of inspection, be realized
+without needlessly protracting the trusteeship, he shall declare
+a final dividend, but before so doing he shall give notice
+in manner prescribed to the persons whose claims to be
+creditors have been notified to him, but not established to
+his satisfaction, that if they do not establish their claims to
+the satisfaction of the Court within a time limited by the
+notice, he will proceed to make a final dividend, without
+regard to their claims. After the expiration of the time so
+limited, or, if the Court on application by any such clai-
+mant grant him further time for establishing his claim, then
+on the expiration of such further time, the property of the
+
+bankrupt shall be divided among the creditors who have pro-
+ved their debts, without regard to the claims of any other
+persons.
+No action for
+dividend.
