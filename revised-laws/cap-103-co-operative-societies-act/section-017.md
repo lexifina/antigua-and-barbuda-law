@@ -1,0 +1,1 @@
+17. Shares or interest not liable to attachment or sale.

@@ -1,0 +1,1 @@
+13. Copy of Act, rules, by-laws etc., to be open to inspection.
