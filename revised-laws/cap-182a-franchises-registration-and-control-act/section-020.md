@@ -10,5 +10,3 @@ upon any person,
 by or under any enactment relating to copyright, industrial
 designs, patents or trade marks, or by or under any rule
 of common law.
-2 1. The Minister may, by order, exempt any business Exemptions.
-from the application of this Act.
