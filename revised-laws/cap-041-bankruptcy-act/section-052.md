@@ -1,0 +1,43 @@
+5 2. The trustee may, with the permission of the com-
+mittee of inspection, do all or any of the following things-
+(1) Carry on the business of the bankrupt, so far as
+may be necessary for the beneficial winding up of the same;
+(2) Bring, institute, or defend any action or other legal
+proceeding relating to the property of the bankrupt;
+(3) Employ a solicitor or other agent to take any pro-
+ceeding or do any business which may be sanctioned by the
+committee of inspection;
+
+(4) Accept as the consideration for the sale of any pro-
+perty of the bankrupt a sum of money payable at a future
+time subject to such stipulations as to security and other-
+wise as the committee think fit;
+(5) Mortgage or pledge any part of the property of the
+bankrupt for the purpose of raising money for the payment
+of his debts;
+(6) Refer any dispute to arbitration, compromise all
+debts, claims, and liabilities, whether present or future, cer-
+tain or contingent, liquidated or unliquidated; subsisting or
+supposed to subsist between the bankrupt and any person
+who may have incurred any liability to the bankrupt, on
+the receipt of such sums, payable at such times, and generally
+on such terms as may be agreed on;
+(7) Make such compromise or other arrangement as
+may be thought expedient with creditors, or persons claim-
+ing to be creditors, in respect of any debts provable under
+the bankruptcy;
+(8) Make such compromise or other arrangement as
+may be though expedient with respect to any claim arising
+out of or incidental to the property of the bankrupt, made
+or capable of being made on the trustee by any person or
+by the trustee on any person;
+(9) Divide in its existing form amongst the creditors,
+according to its estimated value, any property which from
+its peculiar nature or other special circumstances cannot be
+readily or advantageously sold.
+The permission given for the purposes of this section
+shall not be a general permission to do all or any of the above
+mentioned things, but shall only be a permission to do the
+particular thing or things for which permission is sought in
+the specified case or cases.
+Distribution of Property
