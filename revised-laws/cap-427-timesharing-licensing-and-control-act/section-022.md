@@ -1,0 +1,29 @@
+22.
+(1) Every developing owner, marketing agent or
+supplied to
+Minister.
+managing agent of a timesharing scheme shall, whenever
+required to do so by the Minister, satisfy the Minister that the
+scheme in relation to which he has been granted a licence
+Schedule.
+has made provision for the matters set out in the Schedule.
+(2) Any failure of a developing owner, marketing agent
+or managing agent of a timesharing scheme to satisfy the
+
+LAWS OF ANTlGUA AND BARBUDA
+Minister with respect to any of the matters set out in chc
+Schedule shall be deemed to be a breach of the condition of
+the licence and the Minister may, subject to subsection (3),
+suspend or revoke the licence.
+(3) Before suspending or revoking the licence the
+Minister may serve upon the licensee a notice specifying the
+alleged contravention and requiring the licensee to comply
+or ensure compliance therewith to the satisfaction of the
+Minister within such reasonable period as the Minister may
+specify in the notice and, if at the expiry of such period the
+licensee fails to comply or ensure compliance to the satisfac-
+tion of the Minister, the Minister may suspend or revoke the
+licence.
+(4) Where the Minister suspends a licence he shall serve
+on the licensee a notice of the suspension and the licence
+shall, during the period of any suspension be of no effect.
