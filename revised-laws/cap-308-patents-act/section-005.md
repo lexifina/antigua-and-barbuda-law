@@ -1,0 +1,8 @@
+5. The Registrar shall, if he think fit, refer any Registrar may
+refer application
+application to an examiner, who shall ascertain whether the ,,
+nature of the invention has been fairly described and the
+application, specification, and drawings (if any) have been
+prepared in the prescribed manner, and the title sufficiently
+indicates the subject matter of the invention, and shall report
+thereon to the Registrar.
