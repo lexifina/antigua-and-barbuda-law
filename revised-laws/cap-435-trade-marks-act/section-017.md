@@ -1,0 +1,6 @@
+17. The registration of a person as proprietor of a
+trade mark shall be prima facie evidence of his right to the
+exclusive use of the trade mark, and shall, after the
+expiration of five years from the date of the registration, be
+conclusive evidence of his right to the exclusive use of the
+trade mark, subject to the provisions of this Act.
