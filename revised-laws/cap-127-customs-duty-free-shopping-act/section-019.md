@@ -1,4 +1,7 @@
-19. Searches.
-
+19. A customs officer or other officer authorised by
+the Comptroller may search persons and vehicles entering,
+within or leaving the approved premises, where there is
+reasonable cause to do so.
 PART IV
-OFFENCES AND PENALTIES
+Offences and Penalties
+False
