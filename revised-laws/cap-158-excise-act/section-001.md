@@ -1,2 +1,2 @@
-1. Short title.
-I. PRELIMINARY
+1. This Act may be cited as the Excise Act.
+Short title.
