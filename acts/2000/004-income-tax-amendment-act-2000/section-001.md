@@ -1,0 +1,3 @@
+1. This Act may be cited as the Income Tax (Amendment) Act
+Short title.
+2000.
