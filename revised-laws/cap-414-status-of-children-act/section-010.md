@@ -1,0 +1,52 @@
+10. ( 1 ) Any person who-
+Power of Court to
+make paternity
+(a) being a woman, alleges that any named per-
+son is the father of her child; or
+(6) alleges that the relationship of father and
+child exists between himself and any other person; or
+(c) alleges that he is the father of an unborn
+child; or
+
+(d) being a person having a proper interest in the
+result, wishes to have it determined whether the rela-
+tionship of father and child exists between two named
+persons,
+may apply in such manner as may be prescribed by rules of
+court to the High Court for a declaration of paternity, and if
+it is proved to the satisfaction of the court that the relation-
+ship exists the court may make a paternity order whether or
+not the father or child or both of them are living or dead.
+(2) An application under this section may be brought
+on behalf of the child by any person acting on his behalf.
+(3) The High Court has jurisdiction under this section
+if at the date of the making of any application under this
+section-
+( a ) the child to whom the application relates is
+actually present in Antigua and Barbuda or, if
+deceased, was born in Antigua and Barbuda or was
+domiciled in Antigua and Barbuda at the date of his
+death; or
+(b) the alleged parent of the child against whom
+the application is brought is actually present in Antigua
+and Barbuda or, if deceased, was born in Antigua and
+Barbuda or domiciled in Antigua and Barbuda at the
+date of his death,
+and the High Court also has jurisdiction under this section
+where-
+( a ) the child though absent from Antigua and
+Barbuda at the time of the proceedings, is a citizen of
+Antigua and Barbuda; or
+(b) the alleged parent of the child against whom
+the application is brought, though absent from Antigua
+and Barbuda at the time of the proceedings, is a citizen
+of Antigua and Barbuda.
+(4) No proceeding under this section shall affect any
+final judgment or decree already pronounced or made by a
+court of competent jurisdiction.
+
+( 5 ) Where on an application to the High Court under
+this section the Court has made or has refused to make an
+order, there shall be the same rights of appeal as are in force
+or exist for the time being in respect of civil proceedings in
+the High Court.
