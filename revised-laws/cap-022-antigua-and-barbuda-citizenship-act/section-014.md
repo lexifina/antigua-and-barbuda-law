@@ -1,0 +1,16 @@
+14. (1) Every document purporting to be a notice, Evidence.
+certificate, order or declaration or an entry in a register or
+a subscription of an oath or affirmation of allegiance, given,
+granted or made under this Act or under Chapter VIII of
+the Constitution shall be received in evidence and shall, unless
+the contrary is proved, be deemed to have been given,
+granted or made by or on behalf of the person by whom
+or on whose behalf it purports to have been given, granted
+or made.
+( 2 ) Prima facie evidence of any such document as
+aforesaid may be given by production of a document pur-
+porting to be certified as a true copy thereof by such person
+and in such manner as may be prescribed.
+(3) Any entry in a register made under this Act or under
+Chapter VIII of the Constitution shall be received as evidence
+of the matters stated in the entry.
