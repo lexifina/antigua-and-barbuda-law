@@ -1,0 +1,6 @@
+5. The members of the Committee shall be elected for a term of four years. They
+shall be eligible for re-election if renominated. However, the term of five of the
+members elected at the first election shall expire at the end of two years;
+immediately after the first election the names of these five members shall be
+chosen by lot by the chairman of the meeting referred to in paragraph 3 of this
+article.
