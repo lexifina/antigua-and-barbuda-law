@@ -1,0 +1,16 @@
+28. Where the terms of an agreement to refer future Power of court to
+extend time for
+disputes to arbitration provide that any claims to which the
+agreement applies shall be barred unless notice to appoint arbitration
+proceedings.
+an arbitrator is given or an arbitrator is appointed or some
+other step to commence arbitration proceedings is taken
+within a time fixed by the agreement, and a dispute arises
+to which the agreement applies, the High Court, if it is of
+the opinion that in the circumstances of the case undue hard-
+ship would otherwise be caused, and notwithstanding that
+the time so fixed has expired, may, on such terms, if any,
+as the justice of the case may require, but without prejudice
+to the provisions of any enactment limiting the time for the
+commencement of arbitration proceedings, extend the time
+for such period as it thinks proper.
