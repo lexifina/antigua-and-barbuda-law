@@ -1,7 +1,10 @@
-4. The President shall preside over the session of the
-Foundation Conference. In his absence from any session or part
-of a session the Vice-President shall preside and in the absence
+4.
+Upon the execution of the Deed of Church Order
+in accordance with the provisions of section 8(b) hereof the
+Church shall by virtue of this Act and of the Deed of Church
+Order be constituted and established as an autonomous body
+of Christian believers in the area specified in section 8(c)
+hereof by the name of "the Methodist Church in the
 
-2 2
-of both the Foundation Conference shall appoint one of its members
-to preside.
+Caribbean and the Americas" and under the constitution
+provided for by the Deed of Church Order.

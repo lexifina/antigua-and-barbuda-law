@@ -1,12 +1,25 @@
-26. The Articles of Association may provide for the appoint-
-ment and removal of the directors by the Conference or may
-provide that all the members for the time being and no other per-
-sons shall be directors. In the absence of any such provisions in
-the Articles of Association the appointment and removal of directors
-shall be governed by the statutory provisions (if any) for the time
-being applying to companies registered under the Act or any other
-Act amending or replacing it (so far as such provisions are capable
-of application to the Corporation) and by any provisions in the
-Articles of Association not inconsistent with such statutory
-provisions.
-Winding u p
+26. (a) A purported copy (purporting to be signed Evidence of
+documents.
+by the President, Vice-President or Secretary of the Founda-
+tion Conference or of the Conference) of any of the documents
+specified in paragraph (6) of this section shall be deemed
+to be a true copy of such document and shall be received
+in evidence in all courts and in all proceedings whether civil
+or criminal as if it were the original document, unless some
+error is proved.
+(6) The documents referred to in paragraph (a)
+of this section are:-
+(i) The Deed of Church Order.
+(ii) The Model Trusts.
+(iii) Any resolution of the Foundation Conference
+or of the Conference settling, adopting, revok-
+ing, altering or adding to the. Deed of Church
+Order or the Model Trusts or any part thereof.
+(iv) Any resolution of the Corporation amending
+the provisions of the Fourth Schedule hereto
+
+or the Articles of Association of the
+Corporation.
+(v) Any declaration made under the provisions of
+section 24(c) hereof.
+Trustees'
