@@ -1,0 +1,14 @@
+27. Upon the trial of any person accused of any
+offence alleged to have been committed against the provi-
+sions of this Act, no difference in the date or year, or in
+any legend, marked upon the lawful coin described in the
+indictment, and the date or year, or legend, marked upon
+the false coin counterfeited to resemble or pass for such lawful
+coin, or upon any die, plate, press, tool, or instrument used,
+devised, constructed, adapted, or designed for the purpose
+of counterfeiting or imitating any such lawful coin, shall be
+considered a just or lawful cause or reason for acquitting
+any such person of such offence, and it shall, in any case,
+be sufficient to prove such general resemblance to the lawful
+coin as will show an intention that the counterfeit should
+pass for it.
