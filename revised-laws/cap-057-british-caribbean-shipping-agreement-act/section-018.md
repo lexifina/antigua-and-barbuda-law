@@ -1,0 +1,9 @@
+18. In this Agreement-
+"scheduled port" means a port mentioned in the First
+Schedule hereto, as amended from time to time by
+mutual agreement of the parties hereto and
+operative for the time being;
+
+(A<greement)
+"unscheduled port" means a port other than a scheduled
+port.

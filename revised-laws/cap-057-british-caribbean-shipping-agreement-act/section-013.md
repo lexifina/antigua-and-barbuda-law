@@ -1,0 +1,15 @@
+13. Representatives of the Governments and of the
+Company shall meet from time to time at intervals of not
+
+more than twelve months to review the said services with
+a view to making such adjustments and modifications thereto
+as in the light of experience of traffic requirements may
+appear desirable in the best interest of the service as a whole.
+Such meetings shall be convened by the Executive Secretary
+for the time being of the Regional Economic Committee of
+the British West Indies, British Guiana and British Hon-
+duras (hereinafter called "the Executive Secretary") at the
+instance either of the Governments or the Company. Nothing
+in this Clause shall restrict the right of the parties to amend
+the First Schedule hereto from time to time by mutual
+agreement.
