@@ -1,0 +1,18 @@
+41. (1) If a Judge is satisfied, by proof upon oath, $p~&L2;n
+of
+that any person likely to give material evidence either for ,it,,,
+in first
+the prosecution or for the defence, on the trial of any case, instance.
+will not attend to give evidence, without being compelled
+to do so, he may order that, instead of a subpcena being
+issued, a warrant shall be issued in the first instance for the
+apprehension of such person.
+(2) Every person arrested under any such warrant shall,
+if the trial of the case for which his evidence is required is
+appointed for a time which is more than twenty-four hours
+after the arrest, be taken before a Judge, and the Judge may,
+on his furnishing security by recognizance, to the satisfac-
+tion of the Judge, for his appearance at such trial, order him
+to be released from custody, or shall, on his failing to fur-
+nish such security, order him to be detained for production
+at such trial.
