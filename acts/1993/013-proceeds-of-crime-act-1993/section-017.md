@@ -1,0 +1,20 @@
+17. (1) Subject to section 9 (3). where an application is made
+Forfeiture order
+to the Court under section 9 (1) for a forfeiture order against any
+on abscondence.
+tainted property in consequence of a person's abscondence in
+connection with a scheduled offence and the Court is satisfied
+that-
+(a) any property is tainted property in respect of the
+offence;
+(b)proceedings in respect of a scheduled offence
+committed in relation to that property were
+commenced: and
+(c) the accused charged with the offence referred to in
+paragraph (b) has absconded;
+the Court may order that the property or such of the property as
+is specified by the Court in the order be forfeited to the Crown.
+(2) The provisions of sections 10(2), (3), (4) and (5),11,12 and
+13 shall apply with such modifications as are necessary to give
+effect to this section.
+Confiscation Orders

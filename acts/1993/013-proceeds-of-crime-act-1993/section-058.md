@@ -1,0 +1,10 @@
+58. Where any information or document is examined or
+provided pursuant to an order under section 56, the person by
+whom it is examined or to whom it is provided or any officer or
+person authorised by the Commissioner of Inland Revenue for
+the purpose, may make or cause to be made one or more copies
+thereof and any copy purporting to be certified by the
+Commissioner of Inland Revenue to be a copy made pursuant to
+this section is evidence of the nature and content of the original
+information or document would have had if it had been proved in
+the ordinary way.
