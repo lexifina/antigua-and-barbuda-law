@@ -1,8 +1,10 @@
-13. (1) Subject to the provisions of this Act, the Cor-
-poration may delegate to any director or employee of the
-Corporation the power to carry out on behalf of the Cor-
-poration such functions as the Corporation may determine.
-(2) Every delegation under this section shall be revocable
-by the Corporation and no delegation shall prevent the
-exercise by the Corporation of any function delegated.
-Enforcement of
+13. (1) No action, suit, prosecution or other proceedings
+directors of
+Corporation.
+shall be brought or instituted personally against any director of
+the Corporation in respect of any act bonafide in pursuance or
+execution or intended execution of this Act.
+(2) Where any director of the Corporation is exempt from
+liability by reason only of the provisions of this paragraph the
+Corporation shall be liable to the extent that it would be if the
+said director were a servant or agent of the Corporation.
