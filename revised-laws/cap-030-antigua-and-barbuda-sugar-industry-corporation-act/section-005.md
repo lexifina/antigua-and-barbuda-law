@@ -1,14 +1,10 @@
-5 . (1) Subject to the provisions of this section the
-authorised capital of the Corporation shall be ten million
-
-dollars divided into two million shares of the par value of
-five dollars each.
-(2) The Government may subscribe for the said ten
-million dollars shares or such other amount as the Minister
-may from time to time determine at par:
-Provided that any person may, subject to regulations
-made pursuant to section 16, subscribe for and hold shares
-in the Corporation.
-(3) The Corporation may, from time to time, with the
-approval of the Minister, vary the amount of the authorised
-capital of the Corporation.
+5 . (1) Any director of the Corporation other than the Chair-
+man may at any time resign his office by instrument in writing
+addressed to the Minister and transmitted through the Chairman
+and from the date of the receipt by the Minister of such instru-
+ment such director shall cease to be a director of the Corporation.
+(2) The Chairman may at any time resign his office by
+instrument in writing addressed to the Minister and such resigna-
+tion shall take effect as from the date of the receipt of such instru-
+ment by the Minister.
+Removal of
