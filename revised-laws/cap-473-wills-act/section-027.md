@@ -1,0 +1,21 @@
+27. A general devise of the real estate of the testator, or Agenerd @ftshall
+~nclude estates
+of the real estate of the testator in any place, or in the occupa-
+tion of any person, mentioned in -his will, or otherwise testatorha
+general power of
+described in a general manner, shall be construed to include appointment.
+any real estate, or any real estate to which such description
+shall extend (as the case may be), which he may have power to
+appoint in any manner he may think proper, and shall operate
+as an execution of such power, unless a contrary intentio~l
+shall appear by the will; and, in like manner, a bequest of the
+
+personal estate of the testator, or any bequest of personal
+property described in a general manner, shall be construed to
+include any personal estate, or any personal estate to which
+such* description shall extend (as the case may be), which he
+may have power to appoint in any manner he may think proper,
+and shall operate as an execution of such power, unless a con-
+trary intention shall appear by thc will.
+A devise without
+words of
