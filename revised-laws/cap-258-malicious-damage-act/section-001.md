@@ -1,3 +1,3 @@
-1. Short title.
-PART I - INJURIES BY FIRE T O BUILDINGS,
-AND GOODS THEREIN
+1. This Act may be cited as the Malicious Damage short title.
+Act.
+PART I
