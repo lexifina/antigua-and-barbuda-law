@@ -1,0 +1,10 @@
+81. (1) Subject to the by-laws of a company, a director may, Telephone
+if all the directors of the company consent, participate in a
+Wicipation.
+meeting of directors of the company or of a committee of the
+directors by means of such telephone or other communication
+facilities as permit all persons participating in the meeting to hear
+each other.
+(2) A director who participates in a meeting of directors by
+such means as are described in subsection (1), is, for the purposes
+of this Act, present at the meeting.

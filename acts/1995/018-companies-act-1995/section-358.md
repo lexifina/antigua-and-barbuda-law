@@ -1,0 +1,10 @@
+358. Where an action, suit or proceeding has been dismissed
+action.
+or otherwise decided against an external company on the ground
+that an act or transaction of the company was invalid or prohibited
+by reason of the company's not being registered under this Act,
+the company may, when it becomes registeredunder this Act, and
+upon such terms as to costs as the court may order, maintain anew
+action, suit or other proceeding as if no judgment had been given
+or entered therein.
+ah~rovisions.

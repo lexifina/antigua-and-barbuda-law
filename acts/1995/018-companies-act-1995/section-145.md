@@ -1,0 +1,22 @@
+145. (1) A person who solicits aproxy and is appointed proxy
+meeting.
+holder shall
+(a)
+attend in person, or cause an alternate proxy holder
+to attend, the meeting in respect of which the proxy
+is given, and
+(b) comply with the directions of the shareholder who
+appointed him.
+(2) A proxy holder or an altemte proxy holder has the same
+rights as the shareholder who appointed him
+
+BARBUDA
+(a)
+to speak at the meeting of shareholders in respect of
+any matter,
+(b) to vote by way of ballot at the meeting, and
+(c) except when a proxy holder or an alternate proxy
+holder has conflicting instructions from more than
+one shareholder, to vote at the meeting in respect of
+any matter by way of any show of hands.
+Share Registrants

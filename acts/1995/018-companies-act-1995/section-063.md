@@ -1,0 +1,9 @@
+63. If the powers of the directors of a company to manage the
+business and affairs of the company are in whole or in part
+restricted by the articles of the company, the directors have all the
+rights, powers and duties of the duectors to the extent that the
+articles do not restrict those powers; but the diectors are thereby
+relieved of their duties and liabilities to the extent that the articles
+restrict their powers.
+B Y - L ~ W
+powers.

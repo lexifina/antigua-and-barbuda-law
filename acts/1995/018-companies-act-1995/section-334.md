@@ -1,0 +1,6 @@
+334. (1) Subject to subsection (2), each member of each class Voting by
+of members of a non-profit company has one vote.
+members.
+(2) The articles of a non-profit company may provide that
+each member of a specified.class has more than one vote, or has
+no vote.

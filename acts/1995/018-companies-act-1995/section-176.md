@@ -1,0 +1,9 @@
+176. (1) At the time of sending articles of incorporation, the
+incorporators shall send to the Registrar, in the prescribed form,
+notice of the address of the registered offlce of the company and
+the Registrar shall file the notice.
+(2) Acompany 'shall within 15 days of any change of the address
+of its registered office, send to the Registrar a notice in the
+prescribed form of the change, which the Registrar shall file.
+Company Registers and Records
+Records of

@@ -1,0 +1,6 @@
+523. An oral or written statement or report made by an inspector
+or any other person in an investigation under this Division has
+absolute privilege.
+
+BARBUDA
+Inquiries

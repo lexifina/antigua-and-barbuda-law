@@ -1,0 +1,20 @@
+258. (1) The Registrar shall keep a register crf all the charges Register of charges.
+lodged forregistration under this Division and enter in the register
+with respect to those charges the faflowing particulars
+(a) in any case to which subsection (2) of section 251
+applies, such particulars as are required to be con-
+tained in a statement lodged under that subsection;
+(b) in any case to which section 256 applies, such
+particulars as are required to be contained in a
+statement lodged under paragraph (a) of subsection
+(1) of that section; and
+(c)
+in any other case, such particulars as are required by
+section 251 to be contained in a statement lodged
+under that section.
+(2) The Registrar shall issue a certificate of every registration,
+stating, if applicable, the amount secured by the charge, or, in a
+case referred to in section 255, the maximum amount secured by
+the charge, and the certificate
+is conclusive proof that the
+requirements as to registration have been complied with.
