@@ -1,0 +1,1 @@
+6. Statement to be signed by persons registering.

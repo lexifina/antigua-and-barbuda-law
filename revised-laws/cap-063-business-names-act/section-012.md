@@ -1,0 +1,1 @@
+12. Duty to furnish particulars to Registrar.
