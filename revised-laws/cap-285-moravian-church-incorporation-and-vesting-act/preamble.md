@@ -1,0 +1,6 @@
+CHAPTER 285
+THE MORAVIAN CHURCH INCORPORATION AND
+VESTING ACT
+Arrangement of Sections
+Section
+Preamble.
