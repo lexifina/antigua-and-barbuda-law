@@ -1,2 +1,1 @@
-5. No tax on raw materials to be used for purposes of
-manufacture of chargeable goods.
+5 . Articles for the use of the Government.

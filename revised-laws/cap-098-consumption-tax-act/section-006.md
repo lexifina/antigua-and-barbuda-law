@@ -1,2 +1,2 @@
-6. Mode of determining value of goods for assessing tax
-ad valorem.
+6. Goods re-imported into Antigua and Barbuda on which tax has been
+paid on previous importation and so proved to the satisfaction of the Comptroller.

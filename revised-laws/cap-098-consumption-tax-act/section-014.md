@@ -1,1 +1,2 @@
-14. Recovery of tax.
+14.
+Patterns of no commercial value.

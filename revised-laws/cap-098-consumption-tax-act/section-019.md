@@ -1,1 +1,1 @@
-19. Regulations.
+19. Newspaper.
