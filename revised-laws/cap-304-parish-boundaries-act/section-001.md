@@ -1,0 +1,1 @@
+1. This Act may be cited as the Parish Boundaries Act. Short title.
