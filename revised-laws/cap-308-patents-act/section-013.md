@@ -1,0 +1,11 @@
+13. Every patent shall be in duplicate, and one Date of patent.
+duplicate shall be deposited in the Registrar's office, and every
+patent shall be dated and sealed as of the day of the
+application:
+Provided that no proceedings shall be taken in respect
+of an infringement committed before the publication of the
+complete specification:
+Provided also, that in case of more than one applica-
+tion for a patent for the same invention, the sealing of a
+patent on one of those applications shall not prevent the seal-
+ing of a patent on an earlier application.
