@@ -1,0 +1,27 @@
+42. (1) Where any person proposing to deal with
+registration.
+registered land has, with the consent in writing of the pro-
+prietor, applied for an official search and has stated in his
+application the particulars of the proposed dealing, the
+registration of any instrument affecting the land to be com-
+prised in or affected by the proposed dealing shall be stayed
+for a period (hereinafter referred to as the suspension period)
+of fourteen days from the time at which application for the
+search was made, and a note shall be made in the register
+accordingly.
+(2) If within the suspension period a properly executed
+instrument effecting the proposed dealing is presented for
+registration, such instrument shall have priority over any
+other instrument which may be presented for registration
+during the suspension period, and shall be registered not-
+withstanding any caution or other entry for which application
+for registration may have been made during the suspension
+period.
+(3) Subject to subsection (2) any instrument or docu-
+ment for which application for registration is made during
+the suspension period other than that effecting the proposed
+dealing shall be dealt with in the same manner, shall have
+the same priority and shall be as effectual as if no stay of
+registration had been obtained.
+Merger of
+registered

@@ -1,0 +1,12 @@
+89. A transferee from a lessor or from a lessee shall
+leases.
+possess all the rights, and be subject to all the liabilities, of
+the lessor or lessee, as the case may be, expressed or implied
+in the lease, or arising or which have arisen thereunder, and
+the transferor shall cease to be under any obligation or
+possessed of any rights in respect of the lease:
+Provided that nothing in this section shall affect the rights
+or liabilities of the lessor or lessee, as the case may be, in
+respect of a breach of any of the agreements expressed or
+implied in the lease which occurred before the transfer.
+Transfer of land
