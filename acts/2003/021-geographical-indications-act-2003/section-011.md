@@ -1,0 +1,7 @@
+11. Only producers carrying on their activity in the
+geographical area specified in the Register shall have the right to
+use a registered geographical indication, in the course of trade,
+with respect to the products specified in the Register, provided
+that such products possess the quality, reputation or other
+characteristic specified in the Register.
+Cancellation and
