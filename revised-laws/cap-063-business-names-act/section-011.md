@@ -1,1 +1,0 @@
-11. Penalty for false statements.

@@ -1,1 +1,11 @@
-8. Registration of changes in firm.
+8. Whenever a change is made or occurs in any of
+changes in firm.
+the particulars registered in respect of any firm or person,
+such firm or person shall, within fourteen days after such
+change or such longer period as the Registrar may, on
+application being made in any particular case, whether before
+or after the expiration of such fourteen days, allow, furnish
+by sending by post or delivery to the Registrar a statement
+in writing in the prescribed form specifying the nature and
+date of the change signed and where necessary verified in
+like manner as the statement required on registration.
