@@ -1,0 +1,16 @@
+24.
+The Court may after pronouncing a decree for E",'&,"fOy;z;
+divorce or for nullity of marriage enquire into the existence .,
+to application
+of ante-nuptial or post-nuptial settlements made on the par- of settled
+property.
+ties whose marriage is the subject of the decree, and may
+make such orders with reference to the application of the
+whole or any part of the property settled either for the benefit
+of the children of the marriage or of the parties to the mar-
+riage, as the Court thinks fit, and the Court may exercise
+the powers conferred by this section notwithstanding that
+there are no children of the marriage.
+
+Custody of
+children.

@@ -1,0 +1,19 @@
+17. (1) A husband may, on a petition for divorce or Damages.
+for judicial separation or for damages only, claim damages
+from any person on the ground of adultery with the wife
+of the petitioner.
+(2) A claim for damages on the ground of adultery shall,
+subject to the provisions of any enactment relating to trial
+by jury in the Court, be tried on the same principles and
+in the same manner as actions for criminal conversation were
+tried immediately before the commencement of the
+Matrimonial Causes Act, 1857, and the provisions of this :.&
+21 Vict. c.
+Act with reference to the. hearing and decision of petitions
+shall so far as may be necessary apply to the hearing and
+decision of petitions on which damages are claimed.
+(3) The Court may direct in what manner the damages
+recovered on any such petition are to be paid or applied,
+and may direct the whole or any part of the damages to be
+settled for the benefit of the children, if any, of the mar-
+riage, or as a provision for the maintenance of the wife.
