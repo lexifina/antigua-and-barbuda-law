@@ -1,28 +1,3 @@
-5. Rules.
-SCHEDULE.
-NATIONAL AWARDS
-AN ACT to establish a system of national awards for
-the purpose of according recognition to citizens of Antigua
-and Barbuda and other persons for distinguished or
-meritorious service or for gallantry.
-1. This Act may be cited as the National Awards Act. short title.
-2. There is established and constituted a society of Establishment of
-the Order of
-honour to be known as the "Order of Antigua and Barbuda" Antigua and
-(in this Act referred to as "the Order").
-Barbuda.
-3. The Order shall consist of the Governor-General g,"~'
-the
-of Antigua and Barbuda and such members as the Governor-
-General shall in accordance with the Constitution of the
-Order from time to time appoint.
-
-Constitution of
-the Order.
-4.
-The Order shall be governed by the Constitution
-of the Order of Antigua and Barbuda set out in the Schedule.
-Rules.
 5.
 The Governor-General may make rules as may
 appear to him necessary and expedient for the better carry-
