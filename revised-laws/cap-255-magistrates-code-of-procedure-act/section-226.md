@@ -1,0 +1,10 @@
+226.
+A constable charged with the execution of a
+warrant of distress shall cause the distress to be sold, and
+may deduct out of the amount realized by such sale all costs
+and charges actually incurred in effecting such sale, and shall
+render to the owner the overplus, if any, after retaining the
+
+8 5
+amount of the sum for which the warrant was issued and
+the proper costs and charges of the execution of the warrant.
