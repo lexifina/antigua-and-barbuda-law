@@ -1,1 +1,1 @@
-1. Short title.
+1. This Act may be cited as the Friendly Societies Act. Short title.
