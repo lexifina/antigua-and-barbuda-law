@@ -1,0 +1,6 @@
+CHAPTER 274
+THE MENTAL TREATMENT ACT
+Arrangement of Sections
+Section
+PART I
+PRELIMINARY
