@@ -1,0 +1,11 @@
+5. A licence under this Act shall-
+Conditions of
+licence.
+(a) be in such form as the Minister determines;
+(b) not, be transferable;
+(c) subject to section 10 (2) be valid for a period
+not exceeding one year; and
+(6) be subject to the conditions specified therein.
+
+Register of
+licence.
