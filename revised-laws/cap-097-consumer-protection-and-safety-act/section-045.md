@@ -1,0 +1,5 @@
+45.
+NO prosecution for an offence under this Act shall Limitation of
+be commenced after the expiration of three years from the
+commission of the offence or one year from its discovery
+by the prosecutor, whichever is the earlier.
