@@ -1,0 +1,13 @@
+4 1. (1) Subject to the provisions of this Act, the un-
+paid seller of goods who is in possession of them is entitled
+to retain possession of them until payment or tender of the
+price in the following cases, namely-
+(a) where the goods have been sold without any
+stipulation as to credit;
+(6) where the goods have been sold on credit, but
+the term of credit has expired;
+(c) where the buyer becomes insolvent.
+(2) The seller may exercise his right of lien notwith-
+standing that he is in possession of the goods as agent or
+bailee for the buyer.
+Part delivery.
