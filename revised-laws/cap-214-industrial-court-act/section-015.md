@@ -1,0 +1,21 @@
+15. (1) Where any question arises as to the interpreta-
+orders, awards
+and
+tion of any order or award of the Court, the Minister or
+agreements.
+any party to the matter may apply to the Court for a deci-
+sion on such question and the Court shall decide the matter
+either after hearing the parties or, without such hearing,
+where the consent of the parties has first been obtained. The
+decision of the Court shall be notified to the parties and shall
+be binding in the same manner as the decision on the original
+order or award.
+(2) Where there is any question or difference as to the
+interpretation or application of the provisions of a collective
+agreement any employer or trade union having an interest
+
+in the matter or the Minister may make application to the
+Court for the determination of such question or difference.
+(3) The decision of the Court on any matter before it
+under subsection (2) shall be binding on the parties thereto
+and is final.
