@@ -1,0 +1,4 @@
+12. The Registrar may cancel any entry in the register
+which he is satisfied has ceased to have any effect.
+New editions of
+Register.

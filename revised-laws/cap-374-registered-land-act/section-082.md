@@ -1,0 +1,6 @@
+82.
+A chargee has no right to consolidate his charge
+with any other charge unless the right is expressly reserved
+in the charges or in one of them and is noted in the register
+against all the charges so consolidated.
+Transfers.

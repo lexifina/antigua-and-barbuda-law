@@ -1,0 +1,24 @@
+23. Subject to the provisions of section 27 the registra-
+registration with
+absolute title.
+tion of any person as the proprietor with absolute title of
+a parcel shall vest in that person the absolute ownership of
+that parcel together with all rights and privileges belonging
+or appurtenant thereto, free from all other interests and claims
+whatsoever, but subject-
+(a) to the leases, charges and other incumbrances
+and to the conditions and restrictions, if any, shown
+in the register; and
+(b) unless the contrary is expressed in the register,
+to such liabilities, rights and interests as affect the same
+and are declared by section 28 not to require noting
+on the register:
+Provided that-
+(i) nothing in this section shall be taken to relieve
+a proprietor from any duty or obligation to
+which he is subject as a trustee;
+(ii) the registration of any person under this Act
+shall not confer on him any right to any
+minerals or to any mineral oils unless the same
+are expressly referred to in the register.
+Effect of

@@ -1,0 +1,7 @@
+92. A transfer of a lease of registered land which lease
+leases.
+does not require registration, and is not registered, shall not
+itself require registration, but if application is made to the
+Registrar to register such transfer, he shall not do so unless
+the transfer is in the prescribed form and the lease and prior
+transfers or other dealings therewith have been registered.
