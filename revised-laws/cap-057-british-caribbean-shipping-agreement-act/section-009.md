@@ -1,0 +1,17 @@
+9. The Company shall receive for conveyance as
+priority cargo on the ship or ships operating the said ser-
+vices all such letter and parcel mails as shall be tendered
+to them by an accredited Officer or Agent of the Postal
+Department of any of the Governments, and shall deliver
+all such mails at their destination to an accredited Officer
+or Agent of any such Department. The Company shall make
+reasonable provision to the satisfaction of the Governments
+
+- -
+-
+(Agreement)
+for the safety and protection of any mails whilst in the Com-
+pany's custody. The Governments shall remunerate the Com-
+pany for the conveyance of mails as aforesaid at such rates
+as prevail from time to time for the carriage of mails by sea
+in the Carribbean area.
