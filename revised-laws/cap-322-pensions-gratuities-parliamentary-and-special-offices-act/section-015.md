@@ -1,0 +1,12 @@
+15. Any award payable shall not be assignable or
+transferable except for the purpose of satisfying-
+(a) a debt to Antigua and Barbuda; or
+( b ) an order of any court for the payment of
+periodical sums of money towards the maintenance of
+the wife, former wife or child, being a minor, of the
+person to whom the award is payable,
+and shall not be liable to be attached, sequestered or levied
+upon for or in respect of any debt or claim whatever except
+a debt due to Antigua and Barbuda or any sum recoverable
+pursuant to any such order of a court as aforesaid.
+Disqualification
