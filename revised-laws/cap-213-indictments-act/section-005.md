@@ -1,1 +1,11 @@
-5. Joinder of charges in the same indictment.
+5. Subject to the provisions of the rules under this
+charges in the
+same indictment. Act, charges for more than one felony or for more than one
+misdemeanour, and charges for both felonies and
+misdemeanours, may be joined in the same indictment, but
+where a felony is tried together with any misdemeanour, the
+jury shall be sworn and the person accused shall have the
+same right of challenging jurors as if all the offences charged
+in the indictment were felonies.
+Orders for
+amendment of
