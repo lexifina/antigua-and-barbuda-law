@@ -1,0 +1,2 @@
+29. No individual to hold more than one-fifth of share capital
+of any society.

@@ -1,0 +1,8 @@
+41. The Registrar may, by order in writing, cancel Cancellation of
+registration of a
+the registration of any registered society other than a society soc~ety due to
+which includes among its members one or more registered lack of
+membership.
+societies, if at any time it is proved to his satisfaction that
+the number of the members has been reduced to less than
+ten. Every such order shall take effect from the date thereof.
