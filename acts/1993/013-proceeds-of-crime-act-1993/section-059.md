@@ -1,0 +1,7 @@
+59. No person to whom information or documents have been
+disclosed or provided pursuant to an order under section 56 shall
+further disclose the information or documents except for the
+purposes of the investigation in relation to which the order was
+made, and proceedings under this Act.
+Access to specified information and documents
+held by Government departments etc.
