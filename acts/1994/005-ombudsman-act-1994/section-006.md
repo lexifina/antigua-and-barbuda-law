@@ -1,0 +1,8 @@
+6. (1) All complaints to the Ombudsman and requests for
+investigation by him shall be made in writing.
+(2) Notwithstanding anything provided by or under any
+written law, where any letter written by any person detained on
+a charge or after conviction of any offence is addressed to the
+Ombudsman, it shall be immr diabely forwarded, unopened to the
+Ombudsman by the persoa for the time being in charge of the
+place where the writer is cietained.
