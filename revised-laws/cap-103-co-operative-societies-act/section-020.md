@@ -1,2 +1,14 @@
-20. Deposits by or on behalf of minors.
-2 1. Register of members.
+20. (1) A registered society may receive deposits from
+minors.
+or for the benefit of minors and it shall be lawful for a
+registered society to pay such minors the interest which may
+become due on such deposits. Any deposits made by a minor
+may, together with the interest accrued thereon, be paid to
+that minor; and any deposit made on behalf of a minor may,
+together with the interest accrued thereon, be paid to the
+guardian of that minor for the use of the minor.
+( 2 ) The receipt of any minor or guardian for money
+paid to him under this section shall be a sufficient discharge
+of the liability of the society in respect of that money.
+Register of
+members.

@@ -1,1 +1,9 @@
-8. Societies to be bodies corporate.
+8. The registration of a society shall render it a body ~ ~ ~ ; 4 ' ~ ~ & ~ t e .
+corporate by the name under which it is registered, with
+perpetual succession and with power to hold property, to
+
+enter into contracts, to institute and defend suits and other
+legal proceedings, and to do all things necessary for the pur-
+pose of its constitution.
+Evidence of
+registration.
