@@ -1,0 +1,4 @@
+CHAPTER 114
+THE COUNCIL OF LEGAL EDUCATION ACT
+Arrangement of Sections
+Section
