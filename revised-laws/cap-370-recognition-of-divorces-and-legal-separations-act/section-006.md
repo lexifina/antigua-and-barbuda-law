@@ -1,0 +1,19 @@
+6. (1) The validity of a divorce or legal separation
+granted in a territory other than those listed in the Schedule
+hereto, hereinafter called a "foreign divorce or legal separa-
+tion", shall be recognized if, at the date of the institution
+of the proceedings in the country in which it was obtained-
+(a) either spouse was habitually resident in that
+country; or
+(b) either spousemas a national of that country.
+(2) In relation to a country the law of which uses the
+concept of domicile as a ground of jurisdiction in matters
+of divorce or legal separation, subsection (1) (a) shall have
+effect as if the reference to habitual residence included a
+reference to domicile within the meaning of that law.
+(3) In relation to a country comprising territories in
+which different systems of law are in force in matters of
+divorce or legal separation, the foregoing provisions of this
+section (except those relating to nationality), shall have effect
+as if each territory were a separate country.
+Cross-pr0ceedings
