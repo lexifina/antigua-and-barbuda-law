@@ -1,0 +1,2 @@
+17. Liability for existing contracts on sale or devolution of
+estate.
