@@ -22,11 +22,3 @@ in good faith with a view to the best interests of the corpora-
 tion may authorise the corporation to pay a commission to
 any person in consideration of his purchasing or agreeing
 to purchase shares of the corporation from the corporation.
-5 1. A corporation shall not declare or pay a dividend f;;,"E,bz.d
-if there are reasonable grounds for believing that
-(a) the corporation is unable or would, after the
-payment, be unable to pay its liabilities as they become
-due, or
-(b) the realisable value of the corporation's assets
-would thereby be less than the aggregate of its liabilities
-and stated capital of all classes.
