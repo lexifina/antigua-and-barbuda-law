@@ -1,7 +1,11 @@
-3. Subject to the provisions of paragraph 1 of this Article relating to the
-Special Development Fund, the terms and conditions upon which the Bank may
-receive contributions or loans for special funds, including the Special Develop-
-ment Fund, shall be such as may be agreed upon between the Bank and the con-
-tributor or lender, and special funds may be used in any manner and on any
-terms and conditions not inconsistent with the purpose and functions of the Bank
-or with any agreement relating to such funds.
+3. Each payment of a member in its own or another currency shall be in
+such amount as the Bank, after such consultation with the International Monetary
+Fund as it may consider necessary and utilizing the par value, if any, established
+with the International Monetary Fund, shall determine to be equivalent to the
+full value in terms of dollars of the portion of the subscription being paid. The
+first instalment payable pursuant to paragraph 1 of this Article shall be in such
+amount as that member considers appropriate in accordance with this paragraph,
+
+but shall be subject to such adjustment, to be effected within ninety (90) days
+of the date on which such payment was due, as the Bank shall determine to be
+necessary to constitute the full dollar equivalent of such payment.
