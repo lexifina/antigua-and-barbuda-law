@@ -1,1 +1,12 @@
-4. Provision as to making adulterer co-respondent.
+4.
+( 1 ) On a petition for divorce presented by the hus-
+making adulterer
+co-respon~ent.
+band or in the answer of a husband praying for divorce the
+petitioner or respondent, as the case may be, shall make the
+alleged adulterer a co-respondent unless he is excused by
+the Court on special grounds from so doing.
+(2) On a petition for divorce presented by the wife the
+Court may, if it thinks fit, direct that the person with whom
+the husband is alleged to have committed adultery be made
+a respondent.
