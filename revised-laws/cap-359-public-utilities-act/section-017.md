@@ -1,0 +1,32 @@
+17. (1) All decisions, orders, rules and regulations
+relating to the financial operations of the Authority and
+authorised by this Act shall be made by resolution of the
+Authority at a meeting thereof and shall be recorded in the
+minutes of the Authority.
+(2) The Authority shall keep proper accounts and other
+records in respect of its operations, and shall cause to be
+prepared a statement in respect of each financial year.
+(3) The accounts of the Authority shall be audited by
+auditors to be appointed annually by the Authority.
+(4) The Authority shall, before the commencement of
+each financial year, submit to the Minister for the informa-
+tion of the Parliament a copy of its income and expenditure
+budget, in relation to such year. The Minister shall cause
+copies of such budgets to be laid on the table of each Chamber
+of the Legislature.
+(5) After the end of each financial year, the Authority
+shall, as soon as the accounts of the Authority have been
+audited, cause a copy of the statement of accounts to be
+transmitted to the Minister, together with a copy of any report
+made by the auditors on that statement or on the accounts
+of the Authority. The Minister shall cause a copy of every
+statement and report to be laid on the table of each Chamber
+of the Legislature.
+(6) Notwithstanding any power of the Authority con-
+ferred by this Act, where the Authority intends to embark
+upon any programme for expanding its facilities and ser-
+vices that will involve borrowing moneys upon the credit
+of Antigua and Barbuda or that will require a longer period
+than one year to complete, the Authority shall obtain the
+approval of the Minister responsible for finance thereto before
+incurring any liability in respect thereof.
