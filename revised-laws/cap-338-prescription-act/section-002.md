@@ -1,0 +1,27 @@
+2.
+No claim which may be lawfully made at the c l a l m ~ to right
+of common and
+common law, by custom, prescription, or grant, to any right .the, profits i
+of common, or other profit or benefit, to be taken and enjoyed prendre.
+from or upon any land of our Sovereign Lady the Queen,
+Her Heirs or Successors, or of any ecclesiastical or lay per-
+son or body corporate, except such matters and things as
+are herein specially provided for, and except rent and ser-
+vices, shall, where such right, profit, or benefit shall have
+'been actually taken and enjoyed by any person claiming right
+thereto, without interruption, for the full period of thirty
+
+CAP.' 338)
+years, be defeated or destroyed by showing only that such
+right, profit, or benefit was first taken or enjoyed at any
+time prior to such period of thirty years; but, nevertheless,
+such claim may be defeated in any other way by which the
+same is now liable to be defeated; and, when such right,
+profit, or benefit shall have been so taken and enjoyed as
+aforesaid for the full period of sixty years, the right thereto
+shall be deemed absolute and indefeasible, unless it shall
+appear that the same was taken and enjoyed by some con-
+sent or agreement expressly made or given for that purpose
+by deed or writing.
+Claims of right
+of way, or other
