@@ -1,0 +1,12 @@
+7. (1) An Order under section 3 imposing or vary- Amendment of
+ing any tax may be added to, varied or otherwise amended Order.
+by a subsequent Order made under this section and section 3
+at any time before it ceases to have effect under section 3 (3)
+and (4) or in the case of an Order varying an existing tax
+at any time before it ceases to have effect under section 3 (5)
+or at any time after the resolution is agreed to by the House.
+(2) For the purpose of conferring any relief from a tax
+imposed or varied by an Order under section 3, an Order
+under this section and section 3 may be made with retrospec-
+tive effect to a date not earlier than the commencement of
+the Order so amended.
