@@ -1,0 +1,9 @@
+90. For the purposes of section 89, a general notice
+to the directors of a corporation by a director or an officer
+of the corporation declaring that he is a director or officer
+of or has a material interest in another body and is to be
+regarded as interested in any contract with that body is a
+sufficient declaration of interest in relation to any such
+contract.
+Avoidance of
+nullity.

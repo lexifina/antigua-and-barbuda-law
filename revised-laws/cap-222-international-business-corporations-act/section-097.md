@@ -1,0 +1,30 @@
+97. (1) Except in respect of an action by or on behalf Indemnifying
+director, etc.
+of a corporation or body corporate to obtain a judgment in
+its favoir, a corporation may indemnify
+(a) a director or officer of the corporation,
+(b) a former director or officer of the corporation,
+(c) a person who acts or acted at the corporation's
+request as a director or officer of a body corporate of
+which the corporation is or was a shareholder or creditor,
+and
+(d) the legal representative of any of the persons
+referred to in paragraphs (a) to (c),
+
+5 6
+against all costs, charges and expenses (including an amount
+paid to settle an action or satisfy a judgment) reasonably
+incurred by him in respect of any civil, criminal or
+administrative action or proceeding to which he is made a
+party by reason of being or having been a director or officer
+of that corporation or body corporate.
+(2) Subsection (1) does not apply unless the director or
+officer to be so indemnified
+(a) acted honestly and in good faith with a view
+to the best interests of the corporation, and
+(b) in the case of a criminal or administrative action
+or proceeding that is enforced by a monetary penalty,
+had reasonable grounds for believing that his conduct
+was lawful.
+For derivative
+actions.

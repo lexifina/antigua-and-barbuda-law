@@ -1,0 +1,12 @@
+16. (1) When a corporation has had its name revoked
+and a name assigned to it under section 15, the Director
+must issue a certificate of amendment showing the new name
+
+2 1
+of the corporation and must forthwith give notice of the
+change in the Gazette.
+(2) Upon the issue of a certificate of amendment under
+subsection ( I ) , the articles of the corporation to which the
+certificate refers are amended accordingly on the date shown
+in the certificate.
+PRE-INCORPORATION AGREEMENTS

@@ -1,0 +1,37 @@
+17. (1) Except as provided in this section, a person ~';;~~;;poration
+who enters into a written contract in the name of or on behalf
+of a corporation before it comes into existence is personally
+bound by the contract and is entitled to the benefits of the
+contract.
+( 2 ) Within a reasonable time after a corporation comes
+into existence, it may, by any action or conduct signifying
+its intention to be bound thereby, adopt a written contract
+made, in its name or on its behalf, before it came into
+existence.
+(3) When a corporation adopts a contract under
+subsection (2),
+(a) the corporation is bound by the contract and
+is entitled to the benefits thereof as if the corporation
+had been in existence at the date of the contract and
+had been a party to it; and
+(b) a person who purported to act in the name of
+the corporation or on its behalf ceases, except as pro-
+vided in subsection (4), to be bound by or entitled to
+the benefits of the contract.
+(4) Except as provided in subsection (5), whether or not
+a written contract made before the coming into existence
+of the corporation is adopted by the corporation, a party
+to the contract may apply to the court for an order fixing
+obligations under the contract as joint or joint and several,
+or apportioning liability between or among the corporation
+and a person who purported to act in the name of the cor-
+poration or on its behalf; and the court may, upon the
+application, make any order it thinks fit.
+
+(5) If expressly so provided in the written contract, a
+person who purported to act for or on behalf of a corpora-
+tion before it came into existence is not in any event bound
+by the contract or entitled to the benefits of the contract.
+DIVISION B: CORPORATE CAPABILITIES
+Capacity and
+powers.

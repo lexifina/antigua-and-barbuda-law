@@ -1,0 +1,12 @@
+39. ( 1 ) Subject to subsection ( 2 ) and to its articles, t;',":g:.of
+a corporation may purchase or otherwise acquire shares issued
+by it.
+( 2 ) A corporation shall not make any payment to pur-
+chase or otherwise acquire shares issued by it, if there are
+reasonable grounds for believing that
+( a ) the corporation is unable or would, after that
+payment, be unable to pay its liabilities as they become
+due, or
+( 6 ) the realisable value of the corporation's assets
+would after that payment be less than the aggregate of
+its liabilities and stated capital of all classes.
