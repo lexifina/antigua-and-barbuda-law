@@ -1,0 +1,7 @@
+10. The court may, if it thinks fit, on the application of either
+party, make an order
+(a) extending or reducing any period specified by the
+court pursuant to subsection (2) of section 7; or
+(b) varying or discharging any terms and conditions
+imposed by the court pursuant to that subsection.
+TENANCY ORDERS

@@ -1,0 +1,14 @@
+14. (1) The court may, if it thinks fit on the application of
+(a) the applicant or respondent, or
+(b) the personal representative of either party, make an
+order (in this section referred to as a "revesting
+order") reverting the tenancy accordingly.
+(2) Where a revesting order is made under subsection (I), the
+person in whose favour it is made shall, unless the tenancy is
+sooner lawfully determined, become the tenant of the dwelling
+house subject to the terms and conditions of the tenancy in force
+immediately before the date on which the revesting order was
+made.
+PROVISIONS RELATING TO OCCUPATION ORDERS
+AND TENANCY ORDERS
+Procedure relating

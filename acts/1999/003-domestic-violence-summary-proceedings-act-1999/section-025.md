@@ -1,0 +1,14 @@
+25. (1) The rights conferred on any person in respect of any
+Protection of
+property by an order made under this Act shall be subject to the
+mortgagee.
+rights of any other person entitled to the benefit of any mortgage,
+security, charge or encumbrance affecting the property if such
+mortgage, security, charge or encumbrance was registered before
+theorder was registeredorif therights of that other personentitled
+to that benefit arise under an instrument executed before the date
+of the making of the order.
+(2) Notwithstanding anything in any enactment or in any
+instrument, no money payable under any mortgage, security,
+charge or encumbrance shall be called up or become due by
+reason of the making of an order under this Act.
