@@ -1,0 +1,9 @@
+11. A Visiting Officer may give such directions as he may
+ships.
+deem expedient to the master of a ship in quarantine for securing
+the detention of the ship pending the granting of pratique, including
+directions (if he thinks fit) to take the ship to a specified mooring
+station, anchorage or berthing place generally or specially approved
+by the Harbour Master (or other appropriate authority) for the
+use of ships in quarantine.
+Quarantine
