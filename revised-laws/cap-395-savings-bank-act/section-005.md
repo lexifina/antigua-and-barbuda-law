@@ -1,0 +1,10 @@
+5 . Subject to the provisions of section 11, the Savings
+management.
+Bank shall be under the management and control of the
+Accountant-General who may, subject to the provisions of
+this Act and any rules made thereunder, take such steps as
+may be desirable for the encouragement of thrift, for the
+proper management of the Savings Bank, and otherwise for
+the promotion of the objects and purposes of this Act.
+Employment of
+officers.

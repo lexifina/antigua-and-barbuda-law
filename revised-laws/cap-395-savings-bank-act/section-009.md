@@ -1,0 +1,16 @@
+9. (1) Interest shall be payable on deposits at the rate Interest.
+of 2
+per centum per annum or at such other rate as may
+be fixed from time to time by the Cabinet:
+Provided that not less than three months' notice of any
+change of rate shall be given in the Gazette.
+(2) Such interest shall not be payable on any amount
+less than one dollar or on any fraction of one dollar and shall
+not commence to accrue until the first day of the month next
+following the day of deposit, and shall cease on the last day
+of the month preceding that in which such deposit shall be
+withdrawn.
+(3) Interest on deposits shall, subject to the provisions
+of subsection (2), be calculated to the thirty-first day of
+December in every year and shall then be added to and
+become part of any principal money remaining on deposit.
