@@ -1,0 +1,5 @@
+87. In every case where no time is specially limited
+for making a complaint for an offence under this Act, such
+
+complaint shall be made within three years from the time
+when the matter of such complaint arose, and not after.

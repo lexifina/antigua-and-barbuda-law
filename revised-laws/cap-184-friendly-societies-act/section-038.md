@@ -1,0 +1,13 @@
+38. A member or person having an interest in the Inspection of
+books by
+funds of a registered society or branch may inspect the books
+at all reasonable hours at the registered office of the society
+or branch, or at any place where the books are kept, except
+that the member or person shall not, unless he is an officer
+of the society or branch, or is specially authorized by a
+resolution of the society or branch to do so, have the right
+to inspect the loan account of any other member without
+the written consent of that member.
+
+Friend& Societies
+Limitation of

@@ -1,0 +1,19 @@
+59. (1) Where application is made for a certificate Particulars of
+certificates.
+of the death of a child for the purpose of obtaining a sum
+of money from a society or branch, the name of the society
+or branch, and the sum sought to be obtained therefrom,
+shall be stated to the registrar of deaths.
+(2) The registrar of deaths shall write on or at the foot
+of the certificate the words "to be produced to the
+society or branch (naming the same) said to
+be liable for payment of the sum of $
+(stating the
+same). ' '
+(3) All certificates of the same death shall be numbered
+in consecutive order.
+
+(4) A fee not exceeding twenty-four cents shall be
+charged by the registrar of deaths for each such certificate.
+Cases in which
+certificates may

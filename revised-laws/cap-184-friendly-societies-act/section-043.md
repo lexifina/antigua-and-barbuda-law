@@ -1,0 +1,10 @@
+43.
+(1) A society and, subject to the rules of the Loans to assured
+members.
+society, a branch may advance to a member of at least one
+full year's standing any sum not exceeding one half of the
+amount of an assurance on his life, on the written security
+of himself and two satisfactory sureties for repayment.
+(2) The amount so advanced, with all interest thereon,
+may be deducted from the sum assured, without prejudice
+in the meantime to the operation of the security.
