@@ -1,0 +1,3 @@
+17. The Registrar must, within thirty days after receipt of an application for an
+exemption, grant the exemption requested or send to the applicant written notice of his
+refusal together with reasons therefor.

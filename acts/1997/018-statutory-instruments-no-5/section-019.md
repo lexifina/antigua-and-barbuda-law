@@ -1,0 +1,3 @@
+19. The Registrar must furnish the applicant for an exemption with a copy of any
+information received from any other person under regulation 18 and must allow the
+applicant a reasonable opportunity to respond in writing.
