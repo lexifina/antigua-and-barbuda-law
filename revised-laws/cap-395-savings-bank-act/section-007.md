@@ -1,0 +1,5 @@
+7. Deposits of money to be paid into the Savings Bank
+shall be received and repaid under such conditions as may
+be prescribed.
+Security of
+Government.
