@@ -1,2 +1,2 @@
-1. Short title.
-APPLICATION OF ACT
+1. This Act may be cited as the Interpretation Act. Short title.
+APPLICATION O F ACT

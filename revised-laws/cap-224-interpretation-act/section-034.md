@@ -1,1 +1,4 @@
-34. Repeal and substitution.
+34. Where any law repeals wholly or partially any
+former law and substitutes provisions for the law repealed,
+the repealed law shall remain in force until the substituted
+provisions come into operation.

@@ -1,2 +1,4 @@
-21. Appointment of successor to office during leave of
-absence prior to retirement of substantive holder.
+21. When a substantive holder of any office con-
+stituted by or under any Act is on leave of absence pending
+relinquishment of his office, it shall be lawful for another
+person to be appointed substantively to the same office.
