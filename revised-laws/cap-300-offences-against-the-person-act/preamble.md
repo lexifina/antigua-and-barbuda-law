@@ -1,0 +1,4 @@
+CHAPTER 300
+T H E OFFENCES AGAINST T H E PERSON ACT
+Arrangement of Sections
+Section
