@@ -1,1 +1,16 @@
-5. Conditions of registration.
+5. (1) No society, other than a society of which a
+member is a registered society, shall be registered under this
+Act, which does not consist of at least ten persons each of
+whom is qualified under section 23 for membership under
+this Act.
+(2) The word "co-operative
+7' shall form part of the
+name of every society registered under this Act.
+
+(3) The word "limited" shall be the last word in the
+name of every society with limited liability registered under
+this Act.
+(4) When for the purposes of this section any question
+arises as to age, residence, or occupation of land constituting
+the qualification of any person, that question shall be decided
+by the Registrar whose decision shall be final.

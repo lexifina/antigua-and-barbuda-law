@@ -1,4 +1,16 @@
-30. Restrictions on transfer of share or interest.
-3 1. Liability of past member and estate of deceased member
-for debts of society.
-Property and Funds of Registered Societies
+30. (1) The transfer or charge of the share or interest
+of a member or past member or deceased member in the
+capital of a registered society shall be subject to such condi-
+tions as to maximum holding as may be prescribed by this
+Act or by the rules.
+
+(2) In the case of a society registered with unlimited
+liability, a member shall not transfer any share held by him
+or his interest in the capital of the society or any part thereof,
+unless-
+(a) he has held such share or interest for not less
+than one year; and
+(6) the transfer or charge is made to the society,
+or to a member of the society, or to a person whose
+application for membership has been accepted by the
+committee.

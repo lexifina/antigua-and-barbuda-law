@@ -1,1 +1,7 @@
-26. Votes of members.
+26. No member of any registered society shall have
+more than one vote in the conduct of the affairs of the society:
+Provided that in the case of an equality of votes the
+Chairman shall have a casting vote:
+Provided further that in the case of societies of which
+a registered society is a member that society may have such
+voting powers as are provided in the rules.

@@ -1,1 +1,4 @@
-27. Representation by proxy.
+27. A registered society which is a member of any
+other registered society may appoint any one of its members
+as its proxy for the purpose of voting in the conduct of the
+affairs of such other registered society.
