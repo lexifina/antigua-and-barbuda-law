@@ -1,0 +1,15 @@
+20. Save as provided by section 3 1 the subscription
+recoverable at
+law.
+of a person being or having been a member of a society or
+branch shall not be recoverable at law.
+Registered office.
+1 . (1) Every registered society and branch shall have
+a registered office to which all communications and notices
+may be addressed, and shall send to the Registrar notice
+of the situation of that office, and of every change therein.
+(2) In the case of a branch, the notice shall be sent to
+the Registrar through an officer appointed in that behalf by
+the society of which the branch forms part.
+Appointment of
+trustees.

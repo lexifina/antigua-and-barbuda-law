@@ -1,0 +1,7 @@
+8. A society shall not be registered under a name
+identical with that under which any other existing society
+
+is registered, or so nearly resembling that name as to be
+likely, or in any name likely, in the opinion of the Registrar,
+to deceive the members or the public as to its nature or its
+identity.

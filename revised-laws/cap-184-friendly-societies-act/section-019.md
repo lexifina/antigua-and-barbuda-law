@@ -1,0 +1,9 @@
+19. A society or branch may contribute to the funds, Contributions
+from one society
+and take part by delegates or otherwise in the government to another.
+of any other society or branch of a society, as provided in
+the rules of that first-named society or branch, without
+becoming a branch under this Act of that other society or
+branch.
+
+Subscriptions not

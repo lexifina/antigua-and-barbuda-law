@@ -1,0 +1,9 @@
+40. The rules of a society or branch may provide for
+contributions.
+accumulating at interest, for the use of any member, any
+surplus of his contributions to the funds of the society or
+branch which may remain after providing for any assurance
+in respect of which they are paid and for the withdrawal of
+the accumulations.
+Service in
+Defence Force.

@@ -1,0 +1,19 @@
+33. (1) In the following cases, namely-
+bankruptcy, etc.,
+of officer.
+(a) Upon the death or bankruptcy of any officer
+of a society or branch having in his possession by virtue
+of his office any money or property belonging to the
+society or branch; or
+(6) If any execution, attachment, or other process
+is issued against any such officer or against his property,
+his executors or administrators, or trustee in bankruptcy,
+or the person executing the process, respectively, shall upon
+demand in writing of the trustees of the society or branch,
+or of any two of them, or of any person authorized by the
+society or branch, or by the committee thereof, to make the
+demand, pay the money and deliver over the property to
+the trustees of the society or branch in preference to any
+other debt or claim against the estate of the officer.
+(2) In this section, "bankruptcy" includes liquidation
+of a debtor's affairs by arrangement.

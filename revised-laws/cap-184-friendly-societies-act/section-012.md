@@ -1,0 +1,10 @@
+12. A society (other than a benevolent society or Registry of
+dividing
+working-men's club) shall not be disentitled to registry by
+reason of any rule for or practice of dividing any part of
+the funds thereof if the rules of the society contain distinct
+provision for meeting all claims upon the society existing
+at the time of division before any such division takes place.
+
+Registry of
+societies assuring

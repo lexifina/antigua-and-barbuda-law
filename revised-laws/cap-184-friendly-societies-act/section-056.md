@@ -1,0 +1,12 @@
+56. (1) A society or branch shall not pay any sum
+of money upon the death of a member or other person whose
+death is or ought to be entered in any register of deaths,
+
+2 5
+except upon the production of a certificate of that death under
+the hand of the registrar of deaths or other person having
+care of the register of deaths in which that death is or ought
+to be entered.
+(2) This section shall not apply to deaths at sea, nor
+to any death certified by a coroner to be the subject of a
+pending inquest.

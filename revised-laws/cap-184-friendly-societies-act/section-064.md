@@ -1,0 +1,12 @@
+64. (1) A society may, by special resolution, with the
+name.
+approval in writing of the Registrar, change its name, and
+shall not change its name in any other manner.
+(2) Any such change of name shall not affect any right
+or obligation of the society, or of any member thereof, and
+any pending legal proceedings may be continued by or against
+the trustees of the society, or any other officer who may sue
+or be sued on behalf of the society, notwithstanding its new
+name.
+Amalgamation
+and transfer of
