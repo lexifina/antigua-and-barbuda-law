@@ -1,0 +1,18 @@
+50. The application of any reorganisation plan under
+provisions.
+the provisions of this Act is subject to the following conditions:
+(a) the reorganisation plan shall be equitable to all
+classes of depositors, other creditors and shareholders;
+(6) the reorganisation plan shall provide for bring-
+ing in new funds so as to establish adequate ratios
+between:
+(i) capital and deposits; and
+(ii) liquid assets and deposits; and
+(c) the reorganisation plan shall provide for the
+removal of any director, manager, secretary, officer or
+employee responsible for the circumstances which led
+to the appointment of a receiver for the financial
+institution and subsequently of an Official Liquidator
+in accordance with sections 40 and 45 (Z), respectively.
+Petition for
+modification or
