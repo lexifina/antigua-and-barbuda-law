@@ -1,0 +1,27 @@
+70. (1) Where a work in electronic form has been purchased
+in electronic form. on t e r n which, expressly or impliedly or by virtue of any rule of
+law, allow the purchaser to copy the work or to adapt it or to
+make copies of an adaptation in connection with his use of it,
+then, in the absence of any express terms -
+(a)
+prohibiting the transfer of the copy by the purchaser,
+imposing obligations which continue after a transfer
+or prohibiting the assignment of any licence or ter-
+minating any licence on a transfer; or
+(b) providing for the terms on which a transferee may do
+the things which the purchaser was permitted to do,
+
+2he Copyright Act, 2003.
+anything which the purchaser was allowed to do may also be
+done by a transferee without infringement of copyright.
+(2) Any copy, adaptation or copy of an adaptation made by
+the purchaser which is not also transferred after the transfer, be
+treated as an infringing copy for all purposes.
+(3) Subsections (I) and (2) apply where the original purchased
+copy is no longer usable and what is transferred is a further
+copy used in its place.
+(4) This section applies also on a subsequent transfer, with
+the substitution for references in subsection (2) to the purchaser
+of references, to the subsequent transferor.
+Miscellaneous Exceptions Relating to Literary, Dramatic,
+Musical and Artistic Works

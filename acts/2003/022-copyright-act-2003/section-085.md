@@ -1,0 +1,8 @@
+85. An act which by virtue of this Part may be done without
+Adaptations.
+infringing copyright in a literary, dramatic or musical work does
+not, where that work is an adaptation, infringe any copyright in
+the work from which the adaptation was made.
+
+Prescribed Exceptions
+Power of Minlster
