@@ -1,4 +1,3 @@
-17. There shall be attached to every balance sheet laid
-before the general meeting a report by the directors with respect
-to the state of the affairs of the Corporation and a report by the
-auditors.
+17. The regulations set out in the Third Schedule ~;~;~~,";~iule.
+hereto shall apply to the Corporation and shall be unalterable
+by the Corporation.

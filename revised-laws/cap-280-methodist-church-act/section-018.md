@@ -1,13 +1,6 @@
-18. (a) The Corporation shall at each annual general
-meeting appoint an auditor or auditors to hold office from the
-conclusion of that, until the conclusion of the next, annual general
-meeting.
-(6) At any general meeting a retiring auditor, however
-appointed, shall be reappointed without any resolution being passed
-unless:-
-(i) he is not qualified for reappointment; or
-(ii) a resolution has been passed at that meeting
-appointing somebody instead of him, or providing
-expressly that he shall not be reappointed; or-
-(iii) he has given the company notice in writing of his
-unwillingness to be reappointed.
+18. The objects and powers for and with which the Objects and
+owers.
+Corporation is constituted are specified in the Fourth gourth schedule.
+Schedule hereto and such objects and powers and the name
+of the Corporation may be altered only to the extent and
+by the means specified in the said Schedule.

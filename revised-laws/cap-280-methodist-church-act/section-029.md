@@ -1,3 +1,399 @@
+29. Nothing in this Act shall prejudice or affect the
+rights of Her Majesty the Queen, Her Heirs and Successors
+or any body politic or corporate or by any other person or
+persons except such as are mentioned in this Act and those
+claiming by, from, through or under them.
+Sections 2(i) and
+7(a) (ix).
+THE FIRST SCHEDULE REFERRED TO
+Eligible Districts
+District
+Ministers
+Laymen
+Bahamas .....................
+1
+2
+Barbados and Trinidad . .
+1
+2
+Central America ...........
+1
+2
+......................
+Guyana
+1
+2
+Honduras ....................
+1
+2
+Jamaica ......................
+3 *
+3 *
+Leeward Islands ...........
+1
+2
+*Including one minister and one layman from the Haiti
+Sub-District.
+
+2 1
+THE SECOND SCHEDULE REFERRED T O
+Section 7(b).
+Procedure of the Foundation Conference
+1. The Foundation Conference shall meet at such time and
+place and by such summons as may have been appointed or issued
+by the Provincial Synod or as may hereafter be appointed or issued
+by the Provincial Synod or (if it does not meet at a convenient
+time to make such arrangements) by its chairman.
+2. If the President, Vice-President or Secretary of the
+Foundation Conference or the Treasurer of the Conference funds
+dies or resigns or becomes unable to act at any time before the
+Foundation Conference meets then the vacancy shall be filled by
+appointment by the chairman for the time being of the Provincial
+Synod, and he shall also be entitled after such consultation to make
+,
+.
+any consequential appointments which may be desirable, including
+the a~~ointment
+of an additional member of the Foundation Con-
+ference in place of any person who was already a member in some
+other capacity but has been appointed President, Vice-President
+or Secretary or Treasurer of the Conference funds under the pro-
+visions of this Clause.
+3. The persons named in section 7(a) of this Act as Presi-
+dent, Vice-President and Secretary of the Foundation Conference
+and as Treasurer of the Conference Funds shall if duly qualified
+under the Deed of Church Order continue to act as such and as
+the like officers of the Conference until their successors appointed
+at the second meeting of the Conference (being the first to be con-
+vened pursuant to the Deed of Church Order) take office, but
+if any such officer of the Foundation Conference is not a person
+so named but has been appointed under the provisions of the last
+preceding clause then he shall hold office only until the execution
+of the Deed of Church Order, and as its first act after such execu-
+tion the Foundation Conference shall elect a President, Vice-
+President or Secretary or a Treasurer of the Conference funds
+as the case may be in his place (he, if duly qualified, being eligible
+for election) by the procedure specified in the Deed of Church
+Order for the election of such officer (or, if none, by simple majority
+on a ballot vote), save that no prior designation shall be required
+and that such other modifications shall apply as may be required
+by the fact that there has been no preceding meeting of the Con-
+ference or of any of its committees.
+4. The President shall preside over the session of the
+Foundation Conference. In his absence from any session or part
+of a session the Vice-President shall preside and in the absence
+
+2 2
+of both the Foundation Conference shall appoint one of its members
+to preside.
+5 . Except as provided by this Act, resolutions shall be pass-
+ed by a majority of the votes of the members present and voting.
+In case of equality of votes the person presiding shall have a second
+or casting vote.
+6. The Foundation Conference may from time to time
+adjourn its sessions and appoint committees as it may think fit.
+7. A quorum shall be thirty persons, including at least one
+of the representatives appointed by the British Conference. If a
+quorum is not present within half an hour of the appointed time
+for the commencement of a session the session shall stand adjourned
+to a time and place decided upon by a majority of the members
+present.
+8. If any session is adjourned without: the fixing of a time
+and place for the adjourned session the time and place shall be
+fixed by the President.
+9. Subject to any resolution of the Foundation Conference
+its procedure shall, on any matter for which provision is not made
+in this Act, follow the procedure of the British Conference.
+10. The decision or declaration of the person presiding at
+a session shall be final on a matter of a procedure or as to the
+members voting for and against any resolution and any such
+declaration as to such numbers shall be conclusive evidence thereof.
+11. After the execution of the Deed of Church Order clauses
+4 to 10 of this Schedule shall apply only in so far as they deal
+with matters not provided for by the Deed of Church Order and
+if the Foundation Conference makes standing Orders under any
+powers in that behalf contained in the Deed of Church Order then
+clauses 4 to 10 inclusive of this Schedule shall thereafter apply
+only in so far as they deal with matters not provided for by the
+Deed of Church Order or such standing orders.
+12.
+After the execution of the Deed of Church Order the
+Foundation Conference may meet in representative session (being
+a session which all members of the Foundation Conference are
+entitled to attend) or in ministerial session (being a session which
+the ministerial members only of the Foundation Conference are
+entitled to attend) and the provisions of the Deed of Church Order
+relating to the Representative Session and the Ministerial Session
+
+2 3
+of the Conference shall be deemed to apply to such sessions of
+the Foundation Conference respectively.
+THE THIRD SCHEDULE REFERRED TO
+Section 17.
+Regulations applying to the Corporation
+Interpretation
+1. In this and the two next following Schedules unless the
+context otherwise requires:-
+(a) "the Act" means the Companies Act.
+(b) "the Court" means the High Court or a Judge thereof
+whether sitting in court or chambers.
+(c) "the Registrar" means the Registrar of Joint Stock Com-
+panies, as described in the Act.
+(4 "the Articles of Association" means the regulations set
+out in the Fifth Schedule to this .Act as altered for the
+time being under the power in thafiehalf contained in
+section 19(b) of this Act.
+(e) "Member", "Director" and "the common seal" mean
+respectively a member, a director and the common seal
+of the Corporation.
+(f) "General Meeting" means a meeting of all the members
+e) "Annual General Meeting" has the meaning assigned
+to it by clause 9 of this Schedule.
+(h) "Special Resolution" has the meaning assigned to it by
+clause 11 of this Schedule.
+Contracts and Authentication of Documents
+2.
+(a) Contracts on behalf of the Corporation may be made
+as follows:
+(i) a contract which if made between private persons
+would be by law required to be in writing, and if
+made according to Antiguan law to be under seal,
+may be made in writing under the common seal.
+(ii) a contract which if made between private persons
+would be by law required to be in writing, signed
+by the parties to be charged therewith, may be made
+on behalf of the Corporation in writing signed by
+
+any person acting under its authority, express or
+implied.
+(iii) a contract which if made between private persons
+would by law be valid although made by parol only
+and not reduced into writing, may be made by parol
+on behalf of the Corporation by any person acting
+under its authority, express or implied.
+(6) A contract made according to this clause shall be
+effectual in law, and shall bind the Corporation and its successors
+and all other parties thereto.
+(c) A contract made according to this clause may be
+varied or discharged in the same manner in which it is authorised
+by this clause to be made.
+3. A bill of exchange or promissory note shall be deemed
+to have been made, accepted or endorsed on behalf of the
+Corporation if made, accepted or endorsed in the name of, or
+by or on behalf or on account of, the Corporation by any person
+acting under its authority.
+4. (a) The Corporation may, by writing under the com-
+mon seal empower any person, either generally or in respect of
+any specified matters, as its attorney, to execute deeds on its behalf
+in any place not situated in Antigua and Barbuda.
+(6) A deed signed by such an attorney on behalf of the
+Corporation and under his seal shall bind the Corporation and
+have the same effect as if it were under the common seal.
+5 . (a) The Corporation may have for use in any place not
+situated in Antigua and Barbuda, an official seal, which shall be
+a facsimile of the common seal (or as near thereto as the laws
+of such place permit) with the addition of the name of every place
+where it is to be used.
+(b) A deed or other document to which such an official
+seal is duly affixed shall bind the Corporation as if it had been
+sealed with the common seal.
+(c) The Corporation may by writing under the common
+seal, authorise any person to affix such an official seal to any deed
+or other document to which the Corporation is party in any such
+place.
+6. A document or proceeding requiring authentication by
+the Corporation may be signed by a director, secretary or other
+
+2 5
+authorised officer of the Corporation, and need not be under the
+common seal.
+Registered Office and Name
+7. (a) The Corporation shall have a registered office, to
+which all communications and notices may be addressed.
+(b) Notice of the situation of the registered office, and
+of any change therein, shall be given within 28 days to the
+Registrar.
+8. The Corporation:-
+(a) shall paint or affix, and keep painted or affixed its
+name on the outside of every office or place in which its business
+is carried on, in a conspicuous position, in letters easily legible,
+(b) shall have its name engraven in legible characters
+on the common seal, and
+(c) shall have its name mentioned in legible characters
+in all its business letters and in all its notices and other official
+publications, and in all bills of exchange, promissory notes,
+endorsements, cheques and orders for money or goods purport-
+ing to be signed by it or on its behalf and in all its bills of parcels,
+invoices, receipts and letters of credit.
+General Meetings
+9. The Corporation shall in each year hold a general
+meeting as its annual general meeting in addition to any other
+meetings in that year, and not more than fifteen months shall elapse
+between one annual general meeting and the next.
+10. (a) Any provision of the Articles of Association shall
+be void in so far as it provides for the calling of a general meeting
+(other than an adjourned meeting) by a shorter notice than:-
+(i) In the case of the annual general meeting, twenty-
+one days' notice in writing; and
+(ii) In the case of a meeting other than an annual general
+meeting or a meeting for the passing of a special
+resolution, fourteen days' notice in writing.
+(b) A general
+eeting shall notwithstanding that it is
+called by shorter notice k
+han that specified in the last foregoing
+sub-clause or in the Articles of Association, as the case may be,
+be deemed to have been duly called if it is so agreed by all the
+members entitled to attend and vote thereat.
+
+1 . (a) A resolution shall be a special resolution when it
+has been passed by a majority of not less than three-fourths of
+the members present and voting at a general meeting of which
+not less than twenty-one days' notice, specifying the intention to
+propose the resolution as a special resolution, has been duly given:
+Provided that, if it is so agreed by all the members having
+the right to attend and vote at any such meeting, a resolution
+may be proposed and passed as a special resolution at a meeting
+of which less than twenty-one days' notice has been given.
+(b) At any meeting at which a special resolution is sub-
+mitted to be passed, a declaration of the chairman that the resolu-
+tion is carried shall be conclusive evidence of the fact without proof
+of the number or proportion of the votes recorded in favour of
+or against the resolution.
+12. A copy of every special resolution shall, within fifteen
+days after the passing thereof, be forwarded to the Registrar and
+recorded by him.
+13. (a) The corporation shall cause minutes of all pro-
+ceedings of general meetings and of meetings of its directors to
+be entered in books kept for that purpose.
+(6) Any such minutes, if purporting to be signed by
+the chairman of the meeting at which the proceedings were had,
+or by the chairman of the next succeeding meeting, shall be
+evidence of the proceedings.
+(c) Where minutes have been made in accordance with
+the provisions of this clause of the proceedings at any general
+meeting of the company or meeting of directors then, until the
+contrary is proved, the meeting shall be deemed to have been duly
+had, and all appointments made thereat shall be deemed to be valid.
+Accounts and Audit
+14. (a) The Corporation shall cause to be kept proper books
+of account with respect to all sums of money received and expended
+by the Corporation and the matters in respect of which the receipt
+and expenditure takes place.
+(6) If any assets have become vested in the Corpora-
+tion otherwise than upon purchase by the Corporation there shall
+be no obligation on the part of the Corporation to make any entries
+in its books of account in respect of such assets, save in so far
+as any sums of money are received or expended by the Corpora-
+tion or any obligations are to the knowledge of the directors incurred
+by or to the Corporation in respect of such assets, but the
+
+Methodist .Church
+Corporation shall nevertheless keep records of the nature and loca-
+tion of such assets so far as such information is within the knowledge
+of the directors, and similar records of all dealings with such assets.
+15.
+(a) The directors shall at some date not later than
+eighteen months after the Foundation Date and subsequently once
+at least in every calendar year lay before the general meeting an
+income and expenditure account for the period, in the case of the
+first account, since the Foundation Date and, in any other case,
+since the preceding account made up to a date not earlier than
+the date of the meeting by more than nine months.
+(b) The directors shall cause to be made out in every
+calendar year, and to be laid before the general meeting, a balance
+sheet as at the date to which the income and expenditure account
+is made up.
+16. Every balance sheet of the Corporation shall be signed
+on behalf of the board by two of the directors.
+17. There shall be attached to every balance sheet laid
+before the general meeting a report by the directors with respect
+to the state of the affairs of the Corporation and a report by the
+auditors.
+18. (a) The Corporation shall at each annual general
+meeting appoint an auditor or auditors to hold office from the
+conclusion of that, until the conclusion of the next, annual general
+meeting.
+(6) At any general meeting a retiring auditor, however
+appointed, shall be reappointed without any resolution being passed
+unless:-
+(i) he is not qualified for reappointment; or
+(ii) a resolution has been passed at that meeting
+appointing somebody instead of him, or providing
+expressly that he shall not be reappointed; or-
+(iii) he has given the company notice in writing of his
+unwillingness to be reappointed.
+19.
+None of the following persons shall be qualified for
+appointment as auditor:-
+(a) an officer or servant of the Corporation.
+(b) a person who is a partner of or in the employment
+of an officer or servant of the Corporation.
+
+(a) The auditors shall make a report to the members
+on the accounts examined by them, and on every balance sheet
+and every income and expenditure account laid before the general
+meeting during their tenure of office.
+(b) The auditors' report shall be read before the general
+meeting and shall be open to inspection by any member.
+(G) Every auditor shall have a right of access at all times
+to the books and accounts and vouchers of the Corporation and
+shall be entitled to require from the officers of the Corporation
+such information and explanation as he thinks necessary for the
+performance of the duties of the auditors.
+(d) The auditors shall be entitled to attend any general
+meeting and to receive all notices of and other communications
+relating to any general meeting which any member is entitled to
+receive and to be heard at any general meeting which they attend
+on any part of the business of the meeting which concerns them
+as auditors.
+2 1. A copy of every account, balance sheet and report laid
+before any general meeting in accordance with the provisions of
+this Schedule shall be laid before the annual meeting of the
+Conference next following such general meeting and the Conference
+may by Standing Order make provision for the sending of copies
+of any such documents to members of the Conference before such
+annual meeting thereof.
+Directors and Secretary
+22. The Corporation shall have at least two directors and
+a secretary.
+23. Anything required or authorised to be done by or to
+the secretary may, if the office is vacant or there is for any other
+reason no secretary capable of acting, be done by or to any assistant
+or deputy secretary or, if there is no assistant or deputy secretary
+capable of acting, by or to any officer of the company authorised
+generally or specially in that behalf by the directors.
+24. A provision requiring or authorising a thing to be done
+by or to a director and the secretary shall not be satisfied by its
+being done by or to the same person acting both as director and
+as, or in place of, the secretary.
+25. The acts of a director shall be valid notwithstanding
+any defect that may afterwards be discovered in his appointment
+or qualification.
+
+26. The Articles of Association may provide for the appoint-
+ment and removal of the directors by the Conference or may
+provide that all the members for the time being and no other per-
+sons shall be directors. In the absence of any such provisions in
+the Articles of Association the appointment and removal of directors
+shall be governed by the statutory provisions (if any) for the time
+being applying to companies registered under the Act or any other
+Act amending or replacing it (so far as such provisions are capable
+of application to the Corporation) and by any provisions in the
+Articles of Association not inconsistent with such statutory
+provisions.
+Winding u p
+27. The Corporation may be wound up as an unregistered
+company in accordance with the provisions of the Act (so far as
+such provisions are capable of application to the Corporation) or
+of any other statutory provisions amending or replacing those
+provisions.
+Limitation of Liability
+28.
+No member shall as such be under any liability for
+the debts obligations, or acts of the Corporation whether in the
+event of its being wound up or otherwise.
+Service of Documents
 29. A document may be served on the Corporation by
 leaving it at or sending it by post to its registered office.
 T H E FOURTH SCHEDULE REFERRED T O

@@ -1,6 +1,10 @@
-27. The Corporation may be wound up as an unregistered
-company in accordance with the provisions of the Act (so far as
-such provisions are capable of application to the Corporation) or
-of any other statutory provisions amending or replacing those
-provisions.
-Limitation of Liability
+27.
+Nothing in this Act shall deprive the Corpora-
+indemnity.
+tion or any other trustee of any rights to which but for this
+Act they would be entitled to be indemnified out of the trust
+property in respect of any mortgage, charge, incumbrance,
+lien, bond, covenant or other obligation under which they
+may have incurred personal liability.
+Exemption from
+stamp duty, etc.

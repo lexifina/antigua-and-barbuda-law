@@ -1,5 +1,8 @@
 28.
-No member shall as such be under any liability for
-the debts obligations, or acts of the Corporation whether in the
-event of its being wound up or otherwise.
-Service of Documents
+No transfer or vesting of property and no adapta-
+tion of trusts nor any other act or thing effected by this Act
+shall give rise to any liability for any tax or duty nor shall
+this Act nor any document nor copy connected therewith
+require to be stamped under any statute imposing or
+regulating the imposition of stamp duty.
+Saving of rights.
