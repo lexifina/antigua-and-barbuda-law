@@ -1,0 +1,3 @@
+17. LEGAL FEES AND EXPENSES OF COUNSEL FOR THE AGENT: For the
+account of the Borrower.
+I
