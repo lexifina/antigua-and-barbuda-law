@@ -1,0 +1,9 @@
+19. (1) Subject to subsection (2), dividends and other Dividends.
+distributions from profits accruing to an approved enterprise
+as a result of the manufacture of an approved product during
+the period of the tax holiday shall when paid to shareholders
+or their nominees be exempt from the payment of income tax.
+(2) Where a shareholder is not resident in a Member
+State the exemption referred to in subsection (1) shall apply
+to so much of the tax as exceeds the tax liability of the
+shareholder in his country of residence.

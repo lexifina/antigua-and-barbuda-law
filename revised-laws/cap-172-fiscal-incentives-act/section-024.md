@@ -1,0 +1,33 @@
+24.
+(1) Where an approved enterprise fails or zA;~,",'t~~~
+or
+neglects-
+manufacture.
+(a) to commence construction of a factory on or
+before the date of construction; or
+(b) to commence manufacture at the factory of an
+approved product in marketable quantities, on or before
+the date of production,
+the Minister may issue a notice in writing requiring it within
+30 days of the date of such notice either-
+(i) to commence construction of a factory or the
+manufacture of the approved product in
+marketable quantities, as the case may be; or
+(ii) to prove to the satisfaction of the Minister that
+the failure or neglect is attributable to a cause
+
+beyond its control and that there is a
+reasonable prospect of its commencing con-
+struction or manufacture, as the case may be,
+within such time as the Minister considers
+reasonable.
+(2) Where an approved enterprise satisfies the re-
+quirements of subparagraph (ii) of subsection (I), the
+Minister shall by Order, substitute for the date of construc-
+tion or the date of production as the case may be, some other
+specified day and thereupon the provisions of this Act shall
+take effect as if the day specified in such Order was the date
+of construction or the date of production as the case may
+be, specified in the order made under section 7.
+Revocation of
+Order.
