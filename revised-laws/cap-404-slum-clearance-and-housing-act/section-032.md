@@ -1,0 +1,25 @@
+32. (1) The Central Authority may, for any purpose Power of Central
+Authority to
+arising in relation to the making, enforcement, or carrying require
+out of a scheme, by notice in writing, require the owner or information as to
+ownership of
+occupier of any land or building in the area to which such premises.
+a scheme relates or is intended to relate or any person
+receiving, whether for himself or for another, rent out of
+any such land or building, to state in writing to the Central
+Authority, within a specified time not less than twenty-one
+days after being so required, particulars of the estate, interest
+or right by virtue of which he owns or occupies such land
+or building or receives such rent (as the case may be) and
+the name and address, and the estate, interest, or right (so
+far as they are known to him) of every person who to his
+knowledge has any estate or interest in or right over or in
+respect of such land or building.
+(2) Every person who is required under this section to
+state in writing any matter or thing to the Central Authority
+and either neglects so to state such matter or thing within
+the time appointed under this section or when so stating any
+such matter or thing makes any statement in writing which
+is to his knowledge false or misleading in a material respect,
+shall be liable, on summary conviction to a penalty not
+exceeding one thousand dollars.

@@ -1,0 +1,31 @@
+30. (1) Where any premises in respect of which any Power of Judge
+to determine
+order or scheme under this Act has become operative form 1,,,,
+where
+the subject matter of a lease, either the lessor or the lessee premises
+demol~shed.
+may apply in writing to a Judge for an order under this
+section.
+(2) Upon any such application as aforesaid, the Judge,
+after giving to any sub-lessee an opportunity of being heard,
+may, if he thinks fit, make an order for the determination
+of the lease, or for the variation thereof, and, in either case,
+either unconditionally or subject to such terms and condi-
+tions (including conditions with respect to the payment of
+
+3 4
+money by any party to the proceedings to any other party
+thereto by way of compensation, damages, or otherwise) as
+the Judge may think just and equitable to impose, regard
+being had to the respective rights, obligations, and liabilities
+of t k parties under the lease and all the other circumstances
+of the case.
+(3) In this section the expression "lease" includes an
+under-lease and any tenancy or agreement for a lease, under-
+lease, or tenancy, whether any such be registered or not and
+the expressions "lessor", "lessee", and " sub-lessee" shall
+be construed accordingly and as including also a person
+deriving title under a lessor, lessee, or sub-lessee.
+Extinguishment
+of ways,
+easements. etc.
