@@ -1,5 +1,11 @@
-5 . Subject to the preceding paragraph, the staff of such missions shall be
-appointed by the Director-General. In appointing such staff he shall have due
-regard to the provisions of Paragraphs 6 and 7 of Article 10 of this Treaty. The
-terms and conditions of service of such staff shall be governed by such rules and
-regulations as govern the staff at the headquarters of the Organisation.
+5. The Authority shall have power to make decisions on all matters within
+its competence. All such decisions shall require the affirmative vote of all Member
+States present and voting at the meeting of the Authority at which such decisions
+
+were taken provided that such decisions shall have no force and effect until ratified
+by those Member States, if any, which were not present at that meeting, or until
+such Member States have notified the Authority of their decision to abstain. Such
+decisions by the Authority shall be binding on all Member States and on all
+institutions of the Organisation and effect shall be given to any such decisions
+provided that it is within the sovereign competence of Member States to imple-
+ment them.
