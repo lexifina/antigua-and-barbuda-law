@@ -1,0 +1,10 @@
+41.
+When appointing a receiver, the Minister shall
+receiver.
+post on the premises of the financial institution a notice
+announcing the appointment and the time when such
+appointment shall be deemed to take effect. This time shall
+not be earlier than the posting of the notice. A copy of the
+notice shall be transmitted to the Registrar of the High Court.
+Financial
+institution may

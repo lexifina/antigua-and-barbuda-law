@@ -1,0 +1,9 @@
+53. Unclaimed funds remaining after the final Unclaimed funds+
+distribution made by the Official Liquidator which are not
+subject to other provisions of this Act shall be deposited by
+the Official Liquidator in the Central Bank and shall be kept
+by the Central Bank for fifteen years, unless claimed by the
+owner before the expiration of that period, and on the
+expiration of that period the funds remaining unclaimed shall
+be presumed to be abandoned property for the purposes of
+section 57.
