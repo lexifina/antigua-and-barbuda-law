@@ -1,0 +1,11 @@
+17. (1) The Director shall by notice in the Gazette and at least Draft special area
+one newspaper published in Antigua and Barbuda invite sub- precautionary
+missions from the public relating to the contents of a draft spe- plan.
+cia1 area precautionary plan.
+(2) The Director shall allow a period of not less than four
+weeks and not more than eight weeks for the receipt by him of
+such submissions.
+(3) From the date of the invitation to the public under subsec-
+tion (I), the Director shall on written application by any person
+permit access to any technical studies used in the preparation of
+the draft special area precautionary plan.
