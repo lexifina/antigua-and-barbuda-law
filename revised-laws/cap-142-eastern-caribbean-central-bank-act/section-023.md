@@ -1,0 +1,7 @@
+23. The Bank shall assist in the enforcement of any law related to the
+counterfeiting of currency in the territories of the Participating Governments and
+certification by a duly authorised officer of the Bank that an item in question
+is or is not genuine shall be prima facie evidence of the fact in any legal proceeding
+in those territories.
+
+PART VI - EXTERNAL RESERVE
