@@ -1,5 +1,28 @@
-2. The States referred to in paragraph 1 (a) of this Article the Governments
-of which sign this Agreement in accordance with Article 39 shall become Members
-of the Corporation. The States mentioned in paragraph l(6) of this Article the
-Governments of which accede to this Agreement in accordance with Article 42
-thereof shall become members of the Corporation.
+2. In this Act, unless the context otherwise requires-
+Interpretation,
+"Agreement" means the Agreement for the establish-
+ment of the Caribbean Investment Corporation,
+set out in the Schedule hereto;
+
+Corporation a
+body Corporate.
+Acceptance of
+Agreement.
+Certain
+provisions of
+Agreement given
+force of law in
+Antigua and
+Barbuda.
+Financial
+provisions for
+giving effect to
+the Agreement.
+Certificate of
+Minister
+conclusive as to
+contents.
+Restriction on
+use of name.
+"Corporation" means the Caribbean Investment Cor-
+poration established by the Agreement.
