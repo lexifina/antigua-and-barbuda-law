@@ -1,0 +1,33 @@
+23. (1) Where any money is payable by the Crown g:&!;;;:ile
+to some person who, under any order of any court, is liable by the Crown,
+to pay any money to any other person, and that other per-
+son would, if the money so payable by the Crown were money
+payable by a subject, be entitled under rules of court to obtain
+an order for the attachment thereof as a debt due or adcru-
+ing due, or an order for the appointment of a sequestrator
+or receiver to receive the money on his behalf, the Supreme
+Court may, subject to the provisions of this Act and in
+accordance with rules of court, make an order restraining
+the first-mentioned person from receiving that money and
+directing payment thereof to that other person, or to the
+sequestrator or receiver:
+Provided that no such order shall be made in respect of-
+(a) any wages or salary payable to any officer of
+the Crown as such;
+(b) any money which is subject to the provisions
+of any enactment prohibiting or restricting assignment
+or charging or taking in execution; or
+(c) any money payable by the Crown to any person
+on account of a deposit in the Government Savings
+Bank.
+(2) The provisions of the preceding subsection shall,
+so far as they relate to forms of relief falling within the
+jurisdiction of a Magistrate's Court, have effect in relation
+to Magistrates' Courts as they have effect in relation to the
+Supreme Court but with the substitution of a reference to
+
+Crown Proceedinp
+Magistrates' Courts Rules for any reference in the said
+subsection to rules of court.
+PART IV
+Discovery.
