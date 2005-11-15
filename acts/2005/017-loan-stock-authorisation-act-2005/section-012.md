@@ -1,0 +1,2 @@
+12.  The Minister may make regulations for the better carrying
+out of the provisions of this Act.
