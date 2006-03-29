@@ -1,0 +1,27 @@
+171. (1) A person shall not
+(a)
+go, with or without a vehicle or ship, onto or into
+any part of a restricted zone of a port facility
+except with the permission of the port facility
+operator or a person acting on behalf of the port
+facility operator and in accordance with any
+conditions subject to which that permission is
+for the time being granted, or
+(b)
+remain in any part of such a restricted zone after
+being requested to leave by the port facility operator
+or a person acting on behalf of the port facility
+operator.
+(2) Subsection (1)(a) does not apply unless it is proved that,
+at the material time, notices stating that the area concerned was
+a restricted zone were posted so as to be readily seen and read
+by persons entering the restricted zone.
+(3) A person who contravenes subsection (1) commits an
+offence and is liable on conviction to a fine not exceeding five
+thousand dollars.
+Unauthorised
+presence in
+restricted zone.
+
+BARBUDA
+No. 1 of 2006
