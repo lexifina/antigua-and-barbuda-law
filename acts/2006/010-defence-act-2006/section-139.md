@@ -1,0 +1,50 @@
+139. (1) The record of the proceedings of a court-martial shall
+be kept in the custody of the Defence Board for not less than the
+prescribed period.
+(2) Subject to this section, any person tried by a court-martial
+is entitled to obtain from the Defence Board on demand at any
+time within the prescribed period and on payment of such fee as
+is prescribed a copy of the record of the proceedings of the court.
+(3) Where a person tried by court-martial dies within the
+prescribed period, his personal representative or any person
+who in the opinion of the Defence Board ought to be treated for
+the purposes of this subsection as his personal representative is,
+subject to this section, entitled to obtain from the Defence Board
+on demand at any time within the period of twelve (12) months
+from the date of death and on payment of the prescribed fee, a
+copy of the record of the proceedings.
+(4) Where on an application pursuant to subsection (2) or (3)
+the Minister certifies that for reasons of security the proceedings
+or any part thereof ought not to be disclosed, the applicant is not
+entitled to a copy of the proceedings, or, as the case may be, the
+part to which the certificate relates.
+Appointment of
+Judge Advocate
+Promulgation.
+Custody of
+proceedings of
+court-martial
+and right of
+accused to a
+copy thereof.
+
+(5) For the purpose of this section "relevant period" in relation
+to any person tried by court-martial means the period of 5 years
+beginning with the date of his acquittal, or, where he was
+convicted, of the promulgation of the findings and sentence, or,
+where a finding of guilty was not confirmed, of the promulgation
+of the withholding of confirmation; but where the proceedings
+relate to two (2) or more charges and the person tried was
+acquitted on one or more of the charges and convicted on another
+or others the relevant period is the period of 5 years beginning
+with the date of the promulgation
+(a)
+of the finding or findings of guilty and the sentence
+thereon; or
+(b)
+of the withholding of confirmation of that finding
+or those findings.
+(6) A reference in this section to the record of the proceedings
+of a court-martial includes a reference to the record of the
+proceedings with respect to the confirmation or revision of the
+findings and sentence of the court-martial.

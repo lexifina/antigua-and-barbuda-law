@@ -1,0 +1,9 @@
+221. (1) No person under the age of 12 years may be enrolled
+in the Antigua and Barbuda  National Cadet Corps.
+(2) A person who desires to enrol in the Cadet Corps shall be
+given a notice in the prescribed form setting out the general
+conditions of enrolment; and the officer commanding shall not
+enrol any such person unless satisfied that the person under-
+stands the notice and wishes to be enrolled.
+(3) No person may be enrolled unless consent to his enrolment
+is given in the prescribed manner by his parent or guardian.

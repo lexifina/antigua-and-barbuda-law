@@ -1,0 +1,5 @@
+138. Any finding, sentence, determination or other thing
+required by this Act to be promulgated, shall be promulgated by
+being communicated to the accused or in such manner as the
+confirming authority or reviewing authority, as the case may be,
+directs, or in such manner as is prescribed.
