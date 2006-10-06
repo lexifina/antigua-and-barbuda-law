@@ -1,0 +1,16 @@
+112. (1) Where
+(a)
+a person required by virtue of this Act to take an
+oath for  the purposes of proceedings before a court-
+martial objects to being sworn and states as the
+ground of his objection either that he has no reli-
+gious belief or that his taking of an oath is contrary
+to his religious belief; or
+(b)
+it is not reasonably praticable to administer an oath
+to that person in the manner appropriate to his
+religious belief,
+he shall be required to make a solemn affirmation in the prescribed
+form instead of taking an oath.
+Confirmation, revision and review of proceedings
+of court-martial

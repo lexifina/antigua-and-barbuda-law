@@ -1,0 +1,11 @@
+70.  (1) Any person who, being subject to military law under
+this Act and having been lawfully sworn as a witness or as an
+interpreter in proceedings before a court held under service law
+or before any board or person having power under service law
+to administer oaths, makes a statement material in those
+proceedings that he knows to be false or does not believe to
+be true commits of an offence and is liable on conviction by
+court-martial to imprisonment for two (2) years or any less
+punishment provided by this Act.
+(2)  No person may be convicted of an offence under this
+section solely on the evidence of one witness.

@@ -1,0 +1,18 @@
+46. (1) A person commits an offence who, being subject to
+military law under this Act, knowing that a mutiny is taking place
+or is intended,
+(a)
+fails to use his utmost endeavours to suppress or
+prevent it, or
+(b)
+fails to report without delay that the mutiny is taking
+place or is intended.
+(2) A person who commits an offence under subsection (1)
+is liable
+(a)
+if the offence was committed with intent to assist
+the enemy, to suffer death or any less punishment
+provided by this Act; and
+(b)
+in any other case, to imprisonment or any less
+punishment provided by this Act.

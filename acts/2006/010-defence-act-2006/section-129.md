@@ -1,0 +1,17 @@
+129. (1) The superintendent or other person in charge of a
+prison, other than a military prison, shall, in so far as regula-
+tions made under this Part provide, receive any person duly sent
+to that prison and confine him until the sentence expires, or the
+prisoner is discharged or delivered over to another authority in
+due course of law.
+(2) Where a person is in military custody in pursuance of a
+military sentence of imprisonment or detention, then, on receipt
+of a written order in that behalf purporting to be signed by that
+person's commanding officer, the superintendent referred to in
+subsection (1), or the officer in charge of a police station, or any
+other person in charge of any other place in which prisoners may
+be lawfully confined, shall keep that person in custody for a period
+not exceeding 7 days unless that person is sooner discharged or
+delivered over to another authority in due course of law.
+Trial of persons ceasing to be subject to military law
+ under this Act

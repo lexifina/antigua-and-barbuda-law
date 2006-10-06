@@ -1,0 +1,14 @@
+120. (1) A sentence of imprisonment or detention passed by
+a court-martial may be reconsidered by the Chief of  Defence Staff
+or by an officer, not being below the rank of Lieutenant Colonel
+or corresponding rank, appointed by the Defence Board, and if
+on any such reconsideration it appears that the conduct of the
+offender since his conviction has been such as to justify remis-
+sion of the sentence, whether in whole or in part, the sentence may
+be remitted accordingly.
+(2) The power to reconsider a sentence may be exercised at
+any time after confirmation, and, if after any review a sentence
+remains effective, it shall be reconsidered at intervals of 6
+months; but delay in complying with this subsection does not
+invalidate the sentence.
+Review of Summary Findings and Awards
