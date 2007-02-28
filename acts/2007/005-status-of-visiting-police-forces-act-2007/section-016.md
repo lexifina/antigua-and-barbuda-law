@@ -1,0 +1,5 @@
+16.  Ships
+Except as section 13 may be made applicable by order of the Minister in respect of the ships of any
+particular designated state, that section does not apply to a claim arising out of or in connection with
+the navigation, operation or salvage of a ship or the loading, carriage or discharge of a cargo, unless
+the claim is a claim arising out of death or injury to the person.
