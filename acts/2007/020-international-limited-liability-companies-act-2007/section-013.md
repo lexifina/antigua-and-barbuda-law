@@ -1,0 +1,3 @@
+13. Duration
+A limited liability company formed under this Act continues perpetually, unless otherwise provided in its articles of organisation, or
+until the limited liability company is dissolved and terminated in accordance with this Act.

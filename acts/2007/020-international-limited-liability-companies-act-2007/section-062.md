@@ -1,0 +1,5 @@
+62. Authority and liability not affected
+Neither the authority of a member to act by or on behalf of the company nor the liability of a member for the acts of the company shall
+be affected in any manner by acceptance of an appointment to the succession committee.
+
+PART VIII – DISSOLUTION
