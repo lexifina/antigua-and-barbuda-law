@@ -1,0 +1,6 @@
+53. Register of foundation council, members and protector
+(1) An international foundation shall keep an internal register of the foundation council, its members and protector at its
+registered office which shall be open to inspection by the founder, any member of the council, any beneficiary, the Court or the
+Commission.
+(2) The register shall contain the name and address of each foundation member and protector and the other information as
+required by the terms of the foundation charter.

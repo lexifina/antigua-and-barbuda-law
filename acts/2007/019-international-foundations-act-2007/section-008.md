@@ -1,0 +1,5 @@
+8. Irrevocable nature of international foundation
+(1) Subject to Part VI, a foundation shall be irrevocable.
+(2) If, after the foundation is established, it becomes impossible for the foundation council to reasonably fulfil or effectuate all of
+the purposes of the foundation, as specified in its charter, the charter may be amended by the foundation council or the foundation may
+be dissolved.

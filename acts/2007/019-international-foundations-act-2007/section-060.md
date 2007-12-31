@@ -1,0 +1,9 @@
+60. Tracing foundation endowment
+(1) Without prejudice to the personal liability of a council member or a protector, a foundation endowment which has been
+charged or dealt with in breach of fiduciary duty, or any property into which it has been converted, may be followed and recovered
+unless—
+(a) it is no longer identifiable as a foundation’s endowment or as the proceeds of such an endowment; or
+(b) it is in the hands of a bona fide purchaser for value who has no actual, constructive or implied notice of the breach of
+fiduciary duty.
+(2) In a case referred to in paragraph (1) (b), the proceeds of the bona fide sale may be recovered and held as foundation
+endowment.
