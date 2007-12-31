@@ -1,0 +1,3 @@
+39. Power of investment
+Unless otherwise directed by the foundation charter, the foundation council may invest the endowment as and for so long as it sees fit
+and, at any time, the council may sell, call in or convert into money any investment and re-invest the moneys produced.

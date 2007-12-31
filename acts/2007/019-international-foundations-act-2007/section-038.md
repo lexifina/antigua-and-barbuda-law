@@ -1,0 +1,3 @@
+38. Power to manage foundation endowment
+Unless the foundation charter or this Act provides otherwise, the foundation council has the exclusive power to hold and manage the
+endowment, including any entity whose shares, equity or ownership interests are comprised directly or indirectly in the endowment.

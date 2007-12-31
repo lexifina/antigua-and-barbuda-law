@@ -1,0 +1,3 @@
+69. Community property
+Unless the foundation charter provides otherwise, property that is determined to be community property prior to its transfer to a
+foundation is no longer community property upon the transfer.

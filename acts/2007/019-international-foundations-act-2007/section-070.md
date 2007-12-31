@@ -1,0 +1,14 @@
+70. Exempt property
+
+The following property is, for all purposes, exempt property which is not available to satisfy any legal process—
+(a) a life insurance policy or annuity contract held, directly or indirectly, by or for the benefit of a foundation, a founder or a
+beneficiary, including its assets and the proceeds from it;
+(b) any residence located within Antigua and Barbuda or elsewhere, including its content or the proceeds of the sale of the
+residence or its contents;
+(c)  any part of the foundation endowment used for the support, health, welfare, benefit or education of a minor or a partially
+or fully disabled individual until
+(i) the minor reaches the age of eighteen years, or the disabled individual is no longer disabled, or
+(ii) the Court has authorised the continuation of the payments after the minor has reached the age of eighteen or after the
+individual is no longer disabled; and
+(d) any part of the foundation endowment used or to be used exclusively for a charitable purpose within the meaning of
+section 11.
