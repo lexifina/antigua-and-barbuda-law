@@ -1,0 +1,3 @@
+20. Notice of existence of limited liability company
+Articles of organisation that are on file with the Commission constitute notice that the limited liability company is a limited liability
+company validly formed under this Act.
