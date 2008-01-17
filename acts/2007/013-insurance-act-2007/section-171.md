@@ -1,0 +1,21 @@
+171. Return to be made on confirmation of scheme
+If the insurance business carried on by a company is transferred to or amalgamated with the insurance
+business of another company, the company to which the insurance business is transferred or the
+company carrying on the amalgamated insurance business shall, within one month after the transfer
+or the amalgamation, submit to the Superintendent
+(a)
+a certified copy of the agreement or deed under which the transfer or the amalgamation is
+effected; and
+(b)
+a statutory declaration made by the Chairman of the board of directors or by the principal
+representative of the company
+(i)
+specifying every payment made or to be made to any person in respect of the trans-
+fer or amalgamation; and
+(ii)
+stating that to the best of his knowledge and belief no other payment, other than
+those specified has been or is to be made in money, policies, bonds, valuable secu-
+rities, property of any description or any other valuable consideration, by or with
+the knowledge of any parties to the transfer or amalgamation.
+PART VII
+GENERAL INSURANCE
