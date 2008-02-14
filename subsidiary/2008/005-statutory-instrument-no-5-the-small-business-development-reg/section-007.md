@@ -1,0 +1,40 @@
+7. SHAREHOLDERS/OWNERS/PARTNERS
+First Shareholder/Owner/Partner:
+(i) Name (First, Middle and Surname):________________________________________________
+(ii) Residential Address:___________________________________________________________
+____________________________________________________________________________
+(iii) Occupation:________________________________________________________________
+(iv) Any former Christian or surname:_________________________________________________
+(v) Any other business or occupation:_______________________________________________
+(vi) Present nationality:___________________________________________________________
+(vii) Nationality of Origin:________________________________________________________
+(viii) Percentage of Shares/Ownership:_______________________________________________
+(ix) Percentage interest in other businesses or companies:_______________________________
+(x) Signature:__________________________________________________________________
+Second Shareholder/Owner/Partner:
+(i) Name (First, Middle and Surname):_______________________________________________
+(ii) Residential Address:__________________________________________________________
+______________________________________________________________________________
+(iii) Occupation:________________________________________________________________
+(iv) Any former Christian or surname:_________________________________________________
+(v) Any other business or occupation:_______________________________________________
+
+(vi) Present nationality:___________________________________________________________
+(vii) Nationality of Origin:________________________________________________________
+(viii) Percentage of Shares/Ownership:_______________________________________________
+(ix) Percentage interest in other businesses or companies:_______________________________
+(x) Signature:__________________________________________________________________
+Third Shareholder/Owner/Partner:
+(i) Name (First, Middle and Surname):_______________________________________________
+(ii) Residential Address:___________________________________________________________
+_____________________________________________________________________________
+(iii) Occupation:________________________________________________________________
+(iv) Any former Christian or surname:_________________________________________________
+(v) Any other business or occupation:_______________________________________________
+(vi) Present nationality:___________________________________________________________
+(vii) Nationality of Origin:________________________________________________________
+(viii) Percentage of Shares/Ownership:_______________________________________________
+(ix) Percentage interest in other businesses or companies:_______________________________
+(x) Signature:__________________________________________________________________
+Continue details of any further Shareholders/Owners/Partners on a separate sheet to be at­
+tached to this form
