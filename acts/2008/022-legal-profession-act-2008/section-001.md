@@ -1,0 +1,3 @@
+1. Short title
+This Act may be cited as the Legal Profession Act, 2008 and shall come into operation on a date as the
+Minister may, by Notice published in the Gazette, appoint.
