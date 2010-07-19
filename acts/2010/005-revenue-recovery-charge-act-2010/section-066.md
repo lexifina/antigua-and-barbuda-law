@@ -1,0 +1,3 @@
+66.
+Amistar
+Azoxistrobin

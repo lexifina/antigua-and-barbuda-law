@@ -1,0 +1,3 @@
+80.
+Herbadox
+Pendimethalin

@@ -1,0 +1,3 @@
+20.
+Demon
+Cypermethryn

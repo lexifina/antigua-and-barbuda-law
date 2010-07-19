@@ -1,0 +1,3 @@
+77.
+Glyfos
+Glyphosate

@@ -1,0 +1,3 @@
+60.
+Vydate
+Oxamyl
