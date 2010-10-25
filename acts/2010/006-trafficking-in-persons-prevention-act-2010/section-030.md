@@ -1,0 +1,3 @@
+30.  Powers of investigation
+An enforcement officer shall have all the powers necessary to carry out an investigation for any
+offence under this Act.
