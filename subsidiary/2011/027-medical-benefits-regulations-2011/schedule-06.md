@@ -1,0 +1,23 @@
+SCHEDULE IX
+Regulation 4
+
+MEDICAL BENEFITS SCHEME
+
+The Medical Benefits Regulations, 2011                                                        30             2011, No. 27
+
+CERTIFICATE OF REGISTRATION
+
+Name:
+
+Address:
+
+Registration Date:
+
+Medical Benefits No:
+
+Medical Benefits Card Due Date:
+
+YOU ARE INELIGIBLE TO CLAIM BENEFITS UNTIL YOU RECEIVE YOUR
+BENEFICIARY CARD WHICH WILL NOT BE ISSUED UNTIL CONTRIBUTIONS
+HAVE BEEN PAID TO THE SCHEME ON YOUR BEHALF FOR A PERIOD OF SIX
+MONTHS.
