@@ -1,0 +1,4 @@
+6.
+Subordinated Debt
+PART III
+CAPITAL ADEQUACY RATIO
