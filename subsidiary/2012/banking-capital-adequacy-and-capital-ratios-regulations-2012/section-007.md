@@ -1,0 +1,4 @@
+7.
+Capital Adequacy Ratio
+PART IV
+IMPAIRMENT OF CAPITAL ADEQUACY
