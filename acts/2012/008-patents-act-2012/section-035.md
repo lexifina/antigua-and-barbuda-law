@@ -1,0 +1,7 @@
+35. Exercise of powers on applications under section 34
+The powers of the Court on an application under section 34 shall be exercised with a view to
+ensuring that the inventor or other person beneficially entitled to a patent receives adequate
+remuneration having regard to the economic value of the licence.
+
+PART X
+INFRINGEMENT

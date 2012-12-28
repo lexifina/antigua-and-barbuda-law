@@ -1,0 +1,9 @@
+52. Correction of errors
+(1) The Registrar may, of his own volition or upon the written request of any interested
+person, correct any clerical error or error in translation or transcription in any application filed
+under this Act, or in any document filed in pursuance of such application, and the Registrar may
+also correct any clerical error in the Register.
+(2) Subsection (1) shall not be construed as giving the Registrar any power to correct in the
+Register, any application or document in a material way.
+
+34            No. 8 of 2012

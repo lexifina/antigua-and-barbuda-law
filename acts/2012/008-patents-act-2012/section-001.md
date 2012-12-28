@@ -1,0 +1,3 @@
+1. Short title and commencement
+This Act may be cited as the Patents Act, 2012 and shall come into operation on such date as the
+Minister may appoint by Order published in the Gazette.
