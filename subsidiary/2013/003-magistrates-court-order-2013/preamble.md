@@ -1,0 +1,21 @@
+ANTIGUA AND BARBUDA
+THE MAGISTRATE’S COURT ORDER, 2013
+STATUTORY INSTRUMENT
+2013, No. 3
+[Published in the Official Gazette Vol. XXXIII No. 4
+ Dated 24th January, 2013. ]
+________
+Printed at the Government Printing Office, Antigua and Barbuda,
+by Ralph George, Acting Government Printer
+— By Authority, 2013.
+800—01.13
+[ Price $1.90 ]
+The Magistrate’s Court Order, 2013.
+2013, No.  3
+4
+ANTIGUA  AND  BARBUDA
+THE MAGISTRATE’S COURT ORDER, 2013
+2013, No. 3
+THE MAGISTRATE’S COURT ORDER, MADE BY THE MINISTER IN EXERCISE OF THE
+POWERS CONFERRED UPON HIM UNDER SECTION 11 OF THE MAGISTRATE’S CODE OF
+PROCEDURE ACT CAP. 255
