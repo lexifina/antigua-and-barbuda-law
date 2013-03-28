@@ -1,0 +1,3 @@
+48. Currency
+PART VII
+INTEREST

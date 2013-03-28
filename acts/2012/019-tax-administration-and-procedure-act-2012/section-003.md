@@ -1,0 +1,3 @@
+3. Scope of the Act
+PART II
+GENERAL PROVISIONS
