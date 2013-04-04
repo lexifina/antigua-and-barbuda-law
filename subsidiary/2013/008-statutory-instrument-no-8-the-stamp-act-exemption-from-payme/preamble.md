@@ -1,0 +1,9 @@
+The Stamp Act (Exemption from payment of Stamp Duty) (No. 3)                                    2013, No. 8
+Order, 2013
+ANTIGUA AND BARBUDA
+THE STAMP ACT (EXEMPTION FROM PAYMENT OF STAMP DUTY) (NO.3)
+ORDER, 2013.
+2013, No. 8
+THE STAMP ACT (EXEMPTION FROM PAYMENT OF STAMP DUTY) (NO. 3) ORDER
+made by the Cabinet under section 9(2) of the Stamp Act, Cap. 410, as amended by section 4
+of the Law Revision (Miscellaneous) (Amendments) Act, 1998, No. 1 of 1998.
