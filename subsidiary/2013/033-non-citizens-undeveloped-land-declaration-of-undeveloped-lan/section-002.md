@@ -1,0 +1,3 @@
+2. Declaration of undeveloped land
+The parcel of land specified in the Schedule is declared to be undeveloped land for the purposes of
+the Non-citizens Undevloped Land Tax Act, Cap. 294.
