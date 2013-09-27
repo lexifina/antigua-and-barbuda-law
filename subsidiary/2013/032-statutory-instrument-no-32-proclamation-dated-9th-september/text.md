@@ -1,0 +1,57 @@
+ANTIGUA  AND BARBUDA
+PROCLAMATION DATED THE 9TH DAY OF SEPTEMBER, 2013, SPECIFYING THE
+23RD OF SEPTEMBER, 2013 TO 25TH OCTOBER, 2013 AS THE PERIOD FOR REG-
+ISTRATION OF ELECTORS UNDER SECTION 18(1) OF THE REPRESENTATION OF
+THE PEOPLE ACT, CAP. 379.
+STATUTORY INSTRUMENT
+2013, No. 32
+[Published in the Ofﬁ cial Gazette Vol. XXXIII No. 49
+ dated  27th September, 2013]
+________
+Printed at the Government Printing Ofﬁ ce, Antigua and Barbuda,
+by Ralph George, Government Printer
+— By Authority, 2013.
+250—10.13
+
+                     [Price $1.55]
+
+Proclamation dated the 9th day of  September, 2013,
+
+          2013, No. 44
+specifying the 23rd of September, 2013 to 25th October,
+2013 as the period for Registration of Electors under
+Section 18(1) of the Representation of the People Act,
+Cap. 379.
+2
+2013, No. 44
+Proclamation dated the 9th day of  September, 2013,
+specifying the 23rd of September, 2013 to 25th October,
+2013 as the period for Registration of Electors under
+Section 18(1) of the Representation of the People Act,
+Cap. 379.
+ANTIGUA  AND BARBUDA
+PROCLAMATION DATED THE 9TH DAY OF SEPTEMBER, 2013, SPECIFYING THE
+23RD OF SEPTEMBER, 2013 TO 25TH OCTOBER, 2013 AS THE PERIOD FOR REG-
+ISTRATION OF ELECTORS UNDER SECTION 18(1) OF THE REPRESENTATION OF
+THE PEOPLE ACT, CAP. 379.
+2013, No. 32
+BY THE GOVERNOR-GENERAL
+A PROCLAMATION
+Dame Louise Agnetha Lake-Tack,
+Governor-General.
+WHEREAS it is provided in section 18(1) of the Representation of the People Act, Cap. 379, as
+amended, that the Governor-General shall, by Proclamation, specify a period within which a person
+who is qualiﬁ ed under section 16, may apply in accordance with the Registration Regulations, to be
+registered as an elector in the constituency in which he qualiﬁ es to be so registered; and
+WHEREAS the Governor-General considers it expedient that a Proclamation be issued in accord-
+ance with section 18 of (1) of the Representation of the People Act, Cap. 379 as amended;
+NOW, THEREFORE, I, DAME LOUISE AGNETHA LAKE-TACK,  Grand Cross of the Most
+Distinguished Order of Saint Michael and Saint George, Governor-General of Antigua and Barbuda,
+hereby by this Proclamation, specify the period commencing on 23rd day of September, 2013 and
+ending on 25th day of October, 2013 as the period within which a person who is qualiﬁ ed under sec-
+tion 16 of the Representation of the People Act may be registered as an elector in the constituency
+in which he qualiﬁ es to be so registered.
+GIVEN at the Governor-General’s Ofﬁ ce, St. John’s
+Antigua, this 9th day of September, 2013 and in
+the sixty-second year of Her Majesty’s Reign.
+GOD SAVE THE QUEEN!
