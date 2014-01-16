@@ -1,0 +1,3 @@
+17. Committee to inform applicant in writing
+ The Committee shall in writing inform every person making an application under section 9 or
+section 18, as the case may be, of the outcome of the application.
