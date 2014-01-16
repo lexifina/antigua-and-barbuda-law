@@ -1,0 +1,3 @@
+1. Short title and commencement
+This Act may be cited as the Antigua State College Act, 2013 and shall come into force on a date
+to be appointed by the Minister, published in the Gazette.
