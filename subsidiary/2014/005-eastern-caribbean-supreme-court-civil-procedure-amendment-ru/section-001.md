@@ -1,0 +1,3 @@
+1. Citation:
+These Rules may be cited as the EASTERN CARIBBEAN SUPREME
+COURT CIVIL PROCEDURE (AMENDMENT) RULES 2013.
