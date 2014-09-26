@@ -1,0 +1,3 @@
+1.
+Short title
+This Act may be cited as the Public Holidays (Amendment) Act, 2014.
