@@ -1,0 +1,2 @@
+4.
+Currency declaration
