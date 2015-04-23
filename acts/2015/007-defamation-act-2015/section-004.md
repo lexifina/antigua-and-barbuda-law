@@ -1,0 +1,3 @@
+4. Application of Act
+PART II
+GENERAL PRINCIPLES
