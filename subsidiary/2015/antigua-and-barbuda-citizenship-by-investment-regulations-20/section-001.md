@@ -1,0 +1,3 @@
+1. Short title
+These Regulations may be cited as the Antigua and Barbuda Citizenship by Investment Regulations,
+2015.
