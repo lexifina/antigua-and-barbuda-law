@@ -1,0 +1,3 @@
+2. Commencement
+
+The Order shall be deemed to have come into operation on the 10th day of July, 2015.
