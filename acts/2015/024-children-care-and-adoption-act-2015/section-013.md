@@ -1,0 +1,44 @@
+13. Request for assistance from parent or child
+(1) A parent or a child may seek assistance from the Director-
+(a)
+if there is a serious or persistent conflict between the parent and the child of such a
+nature that the safety, welfare or well-being of the child is in jeopardy; or
+(b)
+ if the parent is unable to provide adequate protection and supervision for the child
+to such an extent that the safety, welfare or well-being of the child is in jeopardy.
+(2) In responding to a request made under subsection (1), the Director shall consider the
+appropriateness of providing or arranging for the provision of such assistance as is necessary-
+(a)
+to enable the parent and the child to resolve the conflict between them without
+recourse to legal proceedings;
+(b)
+to ensure that the child is adequately supervised; or
+(c)
+ to enable the child and his or her parent to have access to appropriate services.
+(3) In making provision for the receipt of any assistance under subsection (2), with a parent and
+a child, the Director shall ensure that the child, if sufficiently mature, has been counselled about
+the assistance necessary to resolve the conflict with his or her parents and has given consent to
+such assistance.
+(4) If the Director is of the opinion that, despite the assistance provided under subsection (2), the
+safety, welfare or well-being of the child continues to be in jeopardy; he or she shall cause the
+child to be brought before the Court.
+(5) Where the Court is satisfied that―
+(a)
+the child cannot be controlled by a parent;
+(b)
+it is in the best interests of the child; or
+
+Children (Care and Adoption) Act, 2015.                                                 24               No. 24 of 2015
+
+(c)
+the parent understands the results which will follow from and consents to the
+making of the order,
+the Court may place the child under the supervision of the Director or some other person
+appointed by the Court, for a period not exceeding three years, or may make an order under Part
+VIII for the care and protection of the child.
+(6) A parent shall have responsibility for the child unless it is not in the best interests of the
+child that the parent has responsibility for that child.
+(7) This section applies in addition to section 9.
+(8) An order made under subsection (5) may be renewed or varied after its expiry.
+PART IV
+REPORTING

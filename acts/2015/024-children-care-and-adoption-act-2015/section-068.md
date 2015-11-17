@@ -1,0 +1,4 @@
+68. Provision of services to facilitate restoration
+A government department or agency or a funded non-government agency that is requested by the
+Court to provide services to a child or the parent of a child in order to facilitate restoration must
+use its best efforts to provide those services.

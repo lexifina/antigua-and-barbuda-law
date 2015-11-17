@@ -1,0 +1,28 @@
+57. Care plans
+(1) If the Director makes an application to the Court for a care order the Director must
+present a care plan to the Court in the prescribed form, before a final order is made.
+ (2)  The care plan shall make provision for the following―
+
+No. 24 of 2015               43                                                 Children (Care and Adoption) Act, 2015.
+
+(a)
+the allocation of parental responsibility for the duration of the period for which the
+child is removed from the care of his or her parent;
+(b)
+the kind of placement proposed to be sought for the child, including―
+(i) how it relates to permanency planning for the child;
+(ii) any interim arrangement that is proposed for the child pending permanent
+placement and the timetable proposed for achieving a permanent placement;
+(c)
+the arrangements for contact between the child and his or her parent, relatives,
+friends and other persons connected with the child;
+(d)
+the child care service designated to supervise the placement of the child; and
+(e)
+the services that need to be provided to the child.
+(3) The care plan must be made as far as possible with the agreement of the parent of the child
+concerned.
+(4) The care plan is only enforceable if it―
+(a) is developed by the Director through an agreement with the parent of the child and the
+child, where applicable; or
+(b) represents a set of proposals developed by the Director.

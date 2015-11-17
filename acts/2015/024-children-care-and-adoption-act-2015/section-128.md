@@ -1,0 +1,35 @@
+128. Adoption Register
+(1) The Registrar shall maintain a register to be called the Adoption Register, in which shall
+be made such entries as may be directed to be made therein under an adoption order.
+
+No. 24 of 2015               77                                                 Children (Care and Adoption) Act, 2015.
+
+(2) A certified copy of any entry in the Adoption Register, if purporting to be sealed or
+stamped with the seal or stamp of the Office of the Registrar, shall, without any further or other
+proof of that entry, be received as evidence of the adoption to which it relates and, where the entry
+contains a record of the date of the birth or the country of the birth of the adopted child, shall also
+be received as evidence of that date or country in all respects as if the copy were a certified copy
+of an entry in the Register of Births.
+(3) The Registrar shall cause an index of the Adoption Register to be made and kept in the
+Office of the Registrar and every person shall be entitled to search the index and to have a certified
+copy of any entry in such Register in all respects on, and subject to the same terms, conditions and
+regulations as to payment of fees or otherwise as are applicable under the Registration of Births
+and Deaths Act in respect of searches in registers kept in the Office of the Registrar, and in respect
+of the supply from such office of certified copies of entries in the Registers of Births and Deaths.
+ (4) The Registrar shall, in addition to the Adoption Register and the index thereof, keep such
+other registers and books, and make such entries therein, as may be necessary to record and make
+traceable the connection between any entry in the Register of Births which has been marked
+"Adopted" in pursuance of this Act, and any corresponding entry in the Adoption Register.
+(5) The registers and books kept pursuant to subsection (4) shall not be, nor shall any index
+thereof be, open to public inspection and search, nor, except under an order by a court, shall the
+Registrar furnish any person with any information contained in or with any copy or extract from
+such registers or books.
+(6) For the purposes of compliance with the requirements of subsection (2)-
+(a)
+if the precise date of the birth of a child is not proved to the satisfaction of the
+Court, the Court shall determine the probable date of the birth of the child and the
+date so determined shall be specified in the order as the date of birth of the child;
+(b)
+if the given name or surname which the child is to bear after the adoption differs
+from his or her original given name or surname, the new given name or surname
+shall be specified in the order instead of the original given name or surname.

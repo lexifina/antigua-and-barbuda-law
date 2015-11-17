@@ -1,0 +1,3 @@
+113. Application for adoption order
+A prospective adoptive parent with whom a child has been placed for adoption may make an
+application to the Court for an adoption order in accordance with this Part.
