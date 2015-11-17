@@ -1,0 +1,4 @@
+42. Consideration of necessity for interim care order
+An interim care order shall not be made unless the Court is satisfied that the making of the order is
+necessary in the interests of the child, and is preferable to the making of a final order or an order
+dismissing the proceedings.

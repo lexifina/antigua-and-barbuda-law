@@ -1,0 +1,7 @@
+24. Application for certain orders
+This Part shall not prevent the Director from applying to the Court for a care order, at any time
+during or after the investigation and assessment of a request for assistance or a report, if in the
+opinion of the Director, it is necessary or desirable to do so, having regard to the safety, welfare
+and well-being of the child concerned.
+PART VI
+EMERGENCY PROTECTION

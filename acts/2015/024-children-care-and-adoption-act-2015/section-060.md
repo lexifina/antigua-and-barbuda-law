@@ -1,0 +1,12 @@
+60. Other orders which may be made by the Court
+The Court may, in addition to the making of a supervision order or a care order make any of
+the following orders―
+(a)
+an order―
+(i) accepting undertakings;
+(ii) for the provision of support services; or
+(iii) to attend therapeutic or a treatment programme;
+(b)
+a compulsory assistance order; or
+(c)
+a contact order.

@@ -1,0 +1,8 @@
+134. Confidentiality of information
+(1) A member of the Adoption Committee shall not except in the course of, and for the
+purpose of the performance of his or her duties, disclose to any other person anything that comes
+to his or her knowledge related to a matter which is to be, is being or had been determined by the
+Adoption Committee.
+(2)  A member of the Adoption Committee who contravenes subsection (1) is liable to be
+dismissed as a member of the Adoption Committee or may be liable to the penalty stipulated
+under section 135(2).

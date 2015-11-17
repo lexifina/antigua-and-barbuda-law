@@ -1,0 +1,7 @@
+36. Application for care order
+(1) An application for a care order shall be made by the Director under this Part.
+(2)  The application for a care order shall specify the particular care order sought and the
+grounds on which it is sought.
+(3)  Except as provided by this Part, a care order may be made as an interim order or a final
+order.
+(4)  A care order may be varied, but only with the leave of the Court.
