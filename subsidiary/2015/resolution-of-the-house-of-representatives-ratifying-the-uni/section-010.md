@@ -1,0 +1,1 @@
+10. The Committee shall establish its own rules of procedure.
