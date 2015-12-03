@@ -1,0 +1,5 @@
+16. Construction of charge
+In the construction of a charge-sheet or charge there shall be presumed in favour of supporting it
+every proposition which may reasonably be presumed to be impliedly included though not expressed
+therein, and the statement of the offence and the particulars of the offence shall be read and construed
+together.

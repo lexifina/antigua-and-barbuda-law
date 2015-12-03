@@ -1,0 +1,5 @@
+18. Documents to be given to officers, warrant officers and Civilians dealt with summarily.
+An appropriate superior authority shall ensure before investigating and dealing summarily with a
+charge that the accused is give, not less than twenty-four hours before the charge is so investigated
+and dealt with, a copy of the charge-sheet containing the charge upon which he will be so dealt with
+and a copy of the summary or abstract of evidence.
