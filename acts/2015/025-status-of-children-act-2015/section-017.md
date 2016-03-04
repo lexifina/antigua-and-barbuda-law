@@ -1,0 +1,4 @@
+17. Existing rights
+(1)  This Act does not affect rights which became vested before its commencement.
+(2)  Save as provided in subsection (1), this Act applies to persons born and instruments
+executed before as well as after its commencement.
