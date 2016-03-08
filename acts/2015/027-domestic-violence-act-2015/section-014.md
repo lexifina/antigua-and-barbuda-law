@@ -1,0 +1,13 @@
+14. Explanation of orders
+
+(1) Where the Court proposes to make an Interim Protection Order or a Final Protection Order
+and the respondent is before the Court, the Court shall explain to the respondent―
+
+(a)
+ the purpose, terms and effect of the order;
+
+(b)
+ the consequences of  failing to comply with the order; and
+
+(c)
+ the means by which the order may be varied or revoked.

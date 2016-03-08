@@ -1,0 +1,21 @@
+19. Duties of police officers
+(1) A police officer shall respond to every complaint or report alleging domestic violence
+whether or not the person making the complaint or the report is the victim.
+(2) It shall be the duty of a police officer responding to a domestic violence complaint to
+complete a domestic violence report which shall form part of a National Domestic Violence
+Register to be maintained by the Commissioner of Police in the prescribed manner.
+
+No. 27 of 2015             23
+
+(3) A domestic violence report shall be in accordance with Form VIII in Schedule II shall
+include but not be limited to―
+(a)
+the name of the parties;
+(b)
+the relationship and sex of the parties;
+(c)
+information relating to the history of domestic violence between the parties;
+(d)
+the date and time the complaint was received;
+(e)
+the type of the abuse and the weapon used , if any.

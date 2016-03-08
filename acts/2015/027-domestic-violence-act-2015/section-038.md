@@ -1,0 +1,4 @@
+38. Regulations
+The Minister may make regulations to give effect to the provisions of this Act.
+ PART X
+REPEALS AND TRANSITIONALS

@@ -1,0 +1,21 @@
+21. Police powers of arrest without warrant
+(1) For the avoidance of doubt, a police officer may act in accordance with the provisions of the
+Criminal Procedure Act, where he or she has reasonable cause to believe that a person is engaging
+in or attempting to engage in conduct which amounts to physical violence and failure to act
+immediately may result in serious physical injury or death.
+(2) Nothing in this section authorises the entry onto premises by a police officer, for the purpose
+of any search or the arrest of any person, otherwise than in connection with the conduct referred to
+in subsection (1).
+(3) Where a police officer exercises a power of entry pursuant to subsection (1), he or she shall
+immediately submit a written report to the Commissioner of Police, through the head of his
+division where the incident occurred, and the report shall contain the following information―
+(a)
+the reasons for entering the premises without a warrant;
+
+                                   24        No. 27 of 2015
+
+(b)
+the offence being committed or about to be committed; and
+(c)
+the manner in which the investigation was conducted and the measures taken to
+ensure the protection and safety of the person at risk.
