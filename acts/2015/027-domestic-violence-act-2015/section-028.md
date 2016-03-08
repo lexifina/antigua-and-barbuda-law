@@ -1,0 +1,3 @@
+28. Standard of proof
+Every question of fact arising in any proceedings pursuant to the provisions of this Act, other than
+criminal proceedings shall be decided on a balance of probabilities.
