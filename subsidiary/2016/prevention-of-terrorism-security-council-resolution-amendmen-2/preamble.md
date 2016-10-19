@@ -1,0 +1,56 @@
+ANTIGUA AND BARBUDA
+
+THE PREVENTION OF TERRORISM (SECURITY COUNCIL RESOLUTION)
+(AMENDMENT) (NO. 22) ORDER, 2016
+
+STATUTORY INSTRUMENT
+
+2016, No. 51
+
+[Published in the Official Gazette Vol. XXXVI No. 70
+ dated 24th November, 2016]
+
+________
+Printed at the Government Printing Office, Antigua and Barbuda,
+by Philip P. Ashterman, Acting Government Printer
+— By Authority, 2016.
+500—11.16                                                                                                                   [Price $2.25]
+
+The Prevention of Terrorism (Security Council Resolution)        2             2016, No. 51
+(Amendment) (No.22) Order, 2016.
+
+2016, No. 51               3
+The Prevention of Terrorism (Security Council Resolution)
+                                                    (Amendment) (No. 22) Order, 2016.
+
+ANTIGUA AND BARBUDA
+
+THE PREVENTION OF TERRORISM (SECURITY COUNCIL
+RESOLUTION) (AMENDMENT) (NO. 22) ORDER, 2016
+
+ARRANGEMENT
+
+Order
+
+1. Short title.
+
+2. Commencement
+
+3. Amendment of Schedule
+
+The Prevention of Terrorism (Security Council Resolution)        4             2016, No. 51
+(Amendment) (No.22) Order, 2016.
+
+ANTIGUA AND BARBUDA
+
+THE PREVENTION OF TERRORISM (SECURITY COUNCIL RESOLUTION)
+(AMENDMENT) (NO. 22) ORDER, 2016
+
+2016, No.
+
+THE  PREVENTION  OF  TERRORISM  (SECURITY  COUNCIL  RESOLUTION)
+(AMENDMENT) (NO. 22) ORDER, made in exercise of the powers contained in section 4 of
+the Prevention of Terrorism Act 2005, No. 12 of 2005 which authorises the Minister of
+Foreign Affairs to make such provision as may appear to him to be necessary or expedient to
+enable the measures of the United Nations Security Council 1267 Sanctions Committee to be
+effectively applied in Antigua and Barbuda.
