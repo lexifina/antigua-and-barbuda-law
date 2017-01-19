@@ -1,0 +1,42 @@
+THE POLICE ACT (PRESCRIBED FEE FOR LOST PASSPORT REPORTS)
+ORDER, 2017
+STATUTORY INSTRUMENT
+2017, No. 9
+
+[Published in the Official Gazette Vol. XXXVII No. 5
+  dated 19th January, 2017]
+
+________
+Printed at the Government Printing Office, Antigua and Barbuda,
+by Philip P. Ashterman, Acting Government Printer
+— By Authority, 2017.
+
+500—01.17                                                                                                                    [Price $ 1.90]
+
+The Police Act (Prescribed Fee for Lost Passport Reports)                    2
+               2017, No. 9
+Order, 2017.
+
+2017, No. 9                      3                  The Police Act (Prescribed Fee for Lost Passport Reports)
+Regulations, 2017.
+
+THE POLICE ACT (PRESCRIBED FEE FOR LOST PASSPORT REPORTS)
+ORDER, 2017
+
+ARRANGEMENT
+
+Order
+
+1. Short title
+
+2. Prescribed Fee
+
+The Police Act (Prescribed Fee for Lost Passport Reports)                    4
+               2017, No. 9
+Order, 2017.
+
+THE POLICE ACT (PRESCRIBED FEE FOR LOST PASSPORT REPORTS)
+ORDER, 2017
+2017, No. 9
+THE POLICE ACT (PRESCRIBED FEE FOR LOST PASSPORT REPORTS) ORDER
+made in exercise of the powers contained in section 23(2) of the Police Act Cap 330.
