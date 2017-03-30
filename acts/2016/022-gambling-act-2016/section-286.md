@@ -1,0 +1,21 @@
+286. Defence to charge if age material
+
+(1) If the age of a person is material to a charge of an offence against this Act, it is a defence to
+prove that, at the time of the offence, the defendant (if the defendant is the actual offender) or an
+agent or employee (if the defendant is charged merely because of being the principal or employer
+of the actual offender):
+
+The Gambling Act, 2016.                                                                     180                  No. 22 of 2016
+
+(a)
+honestly and reasonably believed that the person whose age is material to the
+offence had attained the age of 18 years; or
+
+(b)
+had sighted acceptable evidence of age of the person whose age is material to the
+offence that indicated the person had attained the age of 18 years.
+
+(2) Evidence that the defendant (if the defendant is the actual offender) or an agent or employee
+(if the defendant is charged merely because of being principal or employer of the actual offender)
+did not request the person whose age is material to the offence to produce acceptable evidence of
+age is evidence that any belief that the person had attained the age of 18 years was not reasonable.

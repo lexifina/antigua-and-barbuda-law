@@ -1,0 +1,8 @@
+293. Inspector may be prohibited from playing gaming equipment
+
+(1) An inspector, if directed in writing by the Authority, shall not play a gaming machine or at a
+gaming table except to such extent as is necessary for the exercise or performance of the
+inspector's powers and functions under this Act.
+
+(2) A direction under subsection (1) may be made subject to such conditions as the Authority
+thinks fit.
