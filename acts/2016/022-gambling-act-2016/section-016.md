@@ -1,0 +1,2 @@
+16. Leave of absence
+The Minister may grant leave of absence to a member.
