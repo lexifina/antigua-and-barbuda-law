@@ -1,0 +1,3 @@
+3. Agreement to have force of law
+
+The Agreement shall have the force of law in Antigua and Barbuda.
