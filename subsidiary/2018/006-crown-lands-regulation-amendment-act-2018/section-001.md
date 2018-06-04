@@ -1,0 +1,3 @@
+1.  Short title
+
+This Act may be cited as the Crown Lands (Regulation) (Amendment) Act, 2018.
