@@ -1,0 +1,5 @@
+15. Other statements
+
+With the exception of a ruling issued under section 14 and other cases authorised by law, no
+statement or agreement concerning a taxpayer’s tax liability made by an officer of the Department
+is binding on the Department.
