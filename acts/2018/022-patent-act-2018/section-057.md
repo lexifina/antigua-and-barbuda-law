@@ -1,0 +1,5 @@
+57. Exercise of discretionary powers
+
+The Registrar shall, before exercising any discretionary power vested in him by this Act or the
+Regulations made thereunder, give any party to a proceeding before him the opportunity of being
+heard if his decision might adversely affect that party.

@@ -1,0 +1,4 @@
+68. Regulations
+
+The Minister may make Regulations providing for any matter which is to be prescribed under this
+Act, or for giving effect to the purposes of this Act.
