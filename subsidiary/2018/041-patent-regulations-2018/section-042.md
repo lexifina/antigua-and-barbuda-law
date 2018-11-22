@@ -1,0 +1,4 @@
+42. Single Inventive Concept
+Claims for a process, the product of that process, apparatus and means for carrying out the
+process, and the process of using the product shall be construed as relating to a single inventive
+concept.

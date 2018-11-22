@@ -1,0 +1,4 @@
+16. Completeness
+A description in an application shall be complete and not depend on any document not available to
+the public when the application was filed and shall, without reference to other applications
+mentioned in the description, be sufficient to support the claims made in the application.

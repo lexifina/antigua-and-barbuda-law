@@ -1,0 +1,4 @@
+50. Change of Agents
+When an applicant under an application revokes the appointment of an agent and, when necessary,
+replaces him with another agent, the applicant shall notify the Registrar of the change of agents
+and send the latest address of his agent to the Registrar.

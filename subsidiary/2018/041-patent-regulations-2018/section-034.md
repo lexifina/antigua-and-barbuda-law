@@ -1,0 +1,6 @@
+34. Filing Time
+Any correspondence with the Office that is due on any day on which the Office is closed for
+business shall be accepted as properly filed if it is received on the next day that the Office is open
+for business.
+PART XI
+JOINT APPLICANTS

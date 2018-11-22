@@ -1,0 +1,4 @@
+30. Mode of Communication
+Applications shall be proceeded with, and other communication with the Office effected by,
+written correspondence and, unless the Registrar for good reason decides otherwise, no regard
+need be given to any other mode of communication with the Office.

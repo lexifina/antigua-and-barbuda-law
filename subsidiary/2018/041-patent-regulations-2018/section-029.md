@@ -1,0 +1,7 @@
+29. Communicating with Office
+(1) Applications, correspondence related to any application, and all communications
+intended for the Office shall be deposited at the Office.
+(2) When communicating with the Office about an application, patent or licence, the
+correspondent shall identify the application, patent or licence clearly and give such information as
+the date of filing, kind of invention, name of applicant, patentee or licensee and registration
+number.
