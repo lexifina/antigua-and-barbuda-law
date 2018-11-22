@@ -1,0 +1,15 @@
+32. Multiple Applicants
+When, in respect of an application, there is more than one applicant, correspondence shall be
+conducted—
+(a)
+with the patent agent or attorney at law who has been named to represent all the
+applicants;
+
+(b)
+with the applicant resident in Antigua and Barbuda who has been nominated to
+represent all the applicants, if no patent agent has been appointed; or
+
+(c)
+with the first applicant named in the application, if there has been neither an agent
+appointed nor an applicant resident in Antigua and Barbuda nominated to represent
+the applicants.
