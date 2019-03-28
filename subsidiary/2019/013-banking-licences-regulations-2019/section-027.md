@@ -1,0 +1,6 @@
+27. State the name of the accounting software to be utilised, including whether it is proprietary or
+purchased and details on the technical support for the system.
+
+…………………………......................................................................................................................
+
+............................……..........................................................................................................................
