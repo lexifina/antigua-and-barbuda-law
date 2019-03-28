@@ -1,0 +1,44 @@
+ANTIGUA AND BARBUDA
+
+THE ANTIGUA AND BARBUDA SALES TAX (MANUFACTURES EXEMPTIONS)
+REGULATIOS (AMENDMENT OF SCHEDULE) ORDER, 2019
+STATUTORY INSTRUMENT
+2019, No. 14
+
+[Published in the Official Gazette Vol. XXXIX No. 20
+ dated 28th March, 2019]
+
+Printed at the Government Printing Office, Antigua and Barbuda,
+by Noel F. Abraham, Acting Government Printer
+— By Authority, 2019.
+
+300—04.19                                                                                                                 [Price: $1.90]
+
+The Antigua and Barbuda Sales Tax ManufacturersExemptions)                 2                 2019, No. 14
+Regulations (Amendment of Schedule) Order, 2019.
+
+2019, No. 14           3                    The Antigua and Barbuda Sales Tax (Manufactures Exemptions)
+
+          Management Procedure) Rules, 2019.
+
+ANTIGUA AND BARBUDA
+THE ANTIGUA AND BARBUDA SALES TAX (MANUFACTURERS EXEMPTIONS)
+REGULATIONS (AMENDMENT OF SCHEDULE) ORDER, 2019
+ARRANGEMENT
+
+Order
+1. Short Title
+2. Amendment of Schedule
+
+The Antigua and Barbuda Sales Tax ManufacturersExemptions)                 4                 2019, No. 14
+Regulations (Amendment of Schedule) Order, 2019.
+
+ANTIGUA AND BARBUDA
+THE ANTIGUA AND BARBUDA SALES TAX (MANUFACTURERS EXEMPTIONS)
+REGULATIONS (AMENDMENT OF SCHEDULE) ORDER, 2019
+2019, No. 14
+
+THE ANTIGUA AND BARBUDA SALES TAX (MANUFACTURERS EXEMPTIONS)
+REGULATIONS (AMENDMENT OF SCHEDULE) ORDER made in exercise of the powers
+contained in section 4 of the Antigua and Barbuda Sales Tax (Manufacturers Exemptions)
+Regulations, 2012.
