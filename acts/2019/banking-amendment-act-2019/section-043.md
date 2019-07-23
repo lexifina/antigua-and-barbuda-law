@@ -1,0 +1,7 @@
+43. Amendment of section 174 - Failure to file report or to pay property
+Section 174 of the principal Act is deleted in its entirety and is substituted as follows –
+
+“174.Failure to file report or to pay property
+A licensed financial institution or licensed financial holding company which fails to comply
+with sections 168(1) and 168(4) and section 170(2) is liable to a penalty of five thousand dollars
+and for a further penalty of one thousand dollars for each day of default.”
