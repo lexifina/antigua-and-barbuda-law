@@ -1,0 +1,6 @@
+30. Patient to be under care of medical practitioner
+
+(1) Each patient admitted to a laboratory shall remain under the care of a medical practitioner.
+
+(2) Each patient admitted to a research facility shall remain under the care and treatment of a
+health practitioner qualified to administer care and treatment for that patient’s sickness or injury.

@@ -1,0 +1,17 @@
+16. Register
+
+(1) The Committee shall prepare and maintain a Register containing names, addresses and such
+other particulars as may be prescribed of all laboratories or facilities which are licensed under this
+Act.
+
+(2) The Committee shall cause the Register to be published in the Gazette as soon as practicable
+after the expiration of thirty days after the commencement of this Act, and thereafter in each year
+as soon as practicable, after the thirty-first day of January, and the thirty-first day of July,
+respectively.
+
+(3) In each year after the Register is published under subsection (2), the Committee shall cause
+to be published in the Gazette as aforesaid a corrected edition of the Register or a list with
+additions made to the Register since it was last published.
+
+(4) The Committee shall keep the Register open at all reasonable times for inspection by
+members of the public.
