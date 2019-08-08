@@ -1,0 +1,10 @@
+SCHEDULE 1
+
+(Rule 10)
+
+        USER FEES FOR ELECTRONIC LITIGATION FILING
+
+DESCRIPTION
+FEE
+Facilitation
+$2.00 per filing
