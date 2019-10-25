@@ -1,0 +1,4 @@
+20. Regulations
+
+The Minister may make regulations generally for giving effect to this Act, and for prescribing
+anything that is required to be prescribed by this Act.
