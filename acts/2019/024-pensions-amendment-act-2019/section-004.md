@@ -1,0 +1,2 @@
+4. Repeal of section 8
+The principal Act is amended by repealing section 8 in its entirety.
