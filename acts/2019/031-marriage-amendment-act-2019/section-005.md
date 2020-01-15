@@ -1,0 +1,2 @@
+5.  Repeal of section 35
+The principal Act is amended by repealing section 35 in its entirety.
