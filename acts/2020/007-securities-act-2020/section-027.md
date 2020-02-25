@@ -1,0 +1,46 @@
+27. Contingency and assurance fund
+
+ (1) A securities exchange or self-regulatory organisation may establish and maintain a
+contingency fund in the prescribed manner.
+ (2) A clearing facility shall establish and maintain a settlement assurance fund, in the
+prescribed manner, to address the failure by any of its participants to deliver securities or monies
+required by the rules of the clearing facility.
+ (3) The securities exchange, clearing facility or self-regulatory organisation shall file with the
+Commission the constituent documents of a fund required by this section and such other
+documents as may be prescribed.
+
+ (4) Where, after consultation with the securities exchange, clearing facility or self-regulatory
+organisation ––
+(a)
+the Commission reasonably believes that a fund established under this section does
+not contain sufficient assets to meet its purpose; and
+(b)
+the securities exchange, clearing facility or self-regulatory organization fails to
+contribute to the fund established under this section, an increased amount
+sufficient to maintain the assets of the fund at a level that the Commission believes
+to be reasonably necessary to pay claims against the fund,
+the Commission may make an order requiring the securities exchange, clearing facility or
+self-regulatory organisation to contribute to such fund such amount required to attain the level that
+the Commission believes to be reasonably necessary to pay the claims.
+(5) The securities exchange, clearing facility or self-regulatory organisation shall at any time—
+(a)
+permit a person authorised by the Commission in writing, to inspect the records
+and assets of any fund referred to in this section;
+(b)
+produce and furnish to the person authorised by the Commission in writing any
+document or record which the person reasonably requests; and
+(c)
+answer any questions that the person authorised by the Commission in writing,
+may ask concerning those records or assets.
+
+ (6) The securities exchange, clearing facility or self-regulatory organisation shall appoint an
+approved auditor to audit the financial statements of a fund established under this section.
+ (7) The securities exchange, clearing facility or self-regulatory organisation that establishes a
+fund under this section shall, within one hundred and twenty business days, after the end of the
+financial year of the fund, file with the Commission the report of the approved auditors appointed
+under subsection (6) together with the financial statements of the fund in such form and containing
+such information as may be prescribed.
+
+42
+(8) Monies held in a fund in accordance with this section shall not be made available for
+payment of the debts or expenses or other obligations of any person other than as prescribed.

@@ -1,0 +1,80 @@
+145. Liability for misrepresentation in prospectus, damages
+(1) Subject to this section, a purchaser who purchases a security distributed under a prospectus
+during its distribution period has the right of action for damages for any loss or damage
+sustained by the purchaser by reason of any misrepresentation in the prospectus, against
+each of the following persons-
+(a)
+the issuer or the selling security holder on whose behalf the distribution is made;
+(b)
+a person who is a director of the issuer at the date of filing of the prospectus;
+(c)
+a person who authorised or caused himself to be named, and is named, in the
+prospectus as a director or as having agreed to become a director, either
+immediately preceding the date of filing of the prospectus or after an interval of
+time thereafter;
+(d)
+where the issuer is not a reporting issuer prior to the distribution, any person who
+was a promoter of the issuer within the twenty-four-month period immediately
+preceding the date of filing of the prospectus;
+(e)
+a person whose consent has been filed as required by section 62(2) but only with
+respect to a misrepresentation in a prospectus derived from, or based on, reports,
+opinions, valuations, or statements that have been made by such person; and
+(f)
+any other person who signed a certificate in the prospectus other than a person
+referred to in paragraphs (a) to (e).
+
+(2) No person, other than the reporting issuer or the selling security holder on whose behalf the
+distribution is made, is liable under subsection (1) if —
+(a)
+having consented to become a director of the issuer, he withdrew his consent
+before the filing of the prospectus and the prospectus was filed without his
+authority or consent;
+(b)
+ the prospectus was filed without his knowledge or consent, he gave reasonable
+public notice of that fact forthwith after becoming aware of it; or
+
+(c)
+after the filing of the prospectus and before the sale of securities under it, he
+became aware of a misrepresentation, withdrew his consent, and gave reasonable
+public notice of the withdrawal of the consent and the reason for it;
+
+(3) No person is liable under section (1) —
+(a)
+where, as regards a misrepresentation in a prospectus made by an expert or based
+on a report, opinion, valuation, or statement made or prepared by an expert—
+(i)
+the misrepresentation fairly represented and was a correct and fair copy of, or
+extract from, the report, opinion, valuation, or statement of the expert; and
+
+(ii)
+that person had reasonable grounds to believe and did believe, up to the
+time of the filing of the prospectus, that the expert making the statement or
+preparing the report, opinion, or valuation was competent to make it, had
+given his consent as required under section 62 and had not withdrawn that
+consent before delivery of a copy of the prospectus for filing, nor had the
+expert, to the knowledge of the person, withdrawn that consent before the
+sale of any securities under the prospectus;
+(b)
+if the purchaser bringing the action knew of the misrepresentation at the time of
+the purchase; or
+(c)
+if, as regards a misrepresentation purporting to be a statement made by a public
+official or contained in what purports to be a copy of, or extract from, a public
+official document, the misrepresentation was a correct and fair representation of
+the statement or a copy of, or extract from, the document.
+
+(4) The liability of all persons referred to in subsection (1) is joint and several as between
+themselves with respect to the same cause of action.
+(5) A person who is found liable to pay a sum in damages may recover a contribution, in whole
+or in part, from a person who is jointly and severally liable under this section to make the same
+payment in the same cause of action unless, in all the circumstances of the case, the court is
+satisfied that it would not be just and equitable.
+
+(6) Notwithstanding subsections (4) and (5), no underwriter is liable for more than the portion of
+the total public offering price represented by the distribution of securities underwritten by that
+underwriter at the time of making the purchase.
+
+(7) In an action brought under this section, the purchaser bringing such action need not prove
+that he was in fact influenced by the misrepresentation or that he relied on the misrepresentation in
+purchasing the security.
