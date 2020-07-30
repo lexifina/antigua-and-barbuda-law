@@ -1,0 +1,2 @@
+28. Removal of tissue only after death
+No tissue may be removed from the body of the donor under this Part until death has occurred.
