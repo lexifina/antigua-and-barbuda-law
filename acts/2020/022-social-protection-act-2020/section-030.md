@@ -1,0 +1,3 @@
+30. Expenses of the Fund
+The expenses of the Fund, including the remuneration of members and staff thereof, shall be paid
+out of the funds and resources of the Fund.
