@@ -1,0 +1,38 @@
+ANTIGUA AND BARBUDA
+
+THE PREVENTION OF TERRORISM (SPECIFIED ENTITIES ACCOUNT AND
+PROPERTY FREEZING) ORDER, 2021
+
+STATUTORY INSTRUMENT
+
+2021, No. 51
+
+[Published in the Official Gazette Vol. XLI No.42
+ dated 25th June, 2021.]
+
+________
+Printed at the Government Printing Office, Antigua and Barbuda,
+by Noel F. Abraham, Government Printer
+— By Authority, 2021
+235—7.21
+
+       [Price $2.25]
+
+ANTIGUA AND BARBUDA
+THE PREVENTION OF TERRORISM (SPECIFIED ENTITIES ACCOUNT AND
+PROPERTY FREEZING) ORDER, 2021
+ARRANGEMENT
+
+Order
+1. Short title.
+2. Commencement
+3. Freezing Order
+
+ANTIGUA AND BARBUDA
+THE PREVENTION OF TERRORISM (SPECIFIED ENTITIES ACCOUNT AND
+PROPERTY FREEZING) ORDER, 2021
+2021, No. 51
+
+THE PREVENTION OF TERRORISM (SPECIFIED ENTITIES ACCOUNT AND
+PROPERTY FREEZING) ORDER made in exercise of the powers contained in section 3 (2)
+(b) of the Prevention of Terrorism Act 2005, No. 12 of 2005.
