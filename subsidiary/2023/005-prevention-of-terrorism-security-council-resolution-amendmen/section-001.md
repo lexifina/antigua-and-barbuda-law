@@ -1,0 +1,3 @@
+1. Short title
+This Order may be cited as the Prevention of Terrorism (Security Council Resolution) (Amendment)
+(No. 2) Order, 2023.
