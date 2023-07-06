@@ -1,0 +1,6 @@
+2. Interpretation
+In these Regulations –
+“qualifying service” means service which may be taken into account in determining whether an
+officer is eligible by length of service for pension or gratuity;
+“pensionable service” means service which may be taken into account in computing pension
+under these Regulations;
