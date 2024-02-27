@@ -1,0 +1,5 @@
+48. PHYSICAL LAYER CHARACTERISTICS
+See paragraph (4) of Schedule 15 of these Regulations
+
+PART XII
+AERONAUTICAL MOBILE SERVICE
