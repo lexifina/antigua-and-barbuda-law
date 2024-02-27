@@ -1,0 +1,6 @@
+72. Replacement of documents
+A person may apply to the Authority in the prescribed form for replacement of documents
+
+Navigation)  Regulations, 2024
+
+issued under these Regulations if such documents are lost or destroyed.

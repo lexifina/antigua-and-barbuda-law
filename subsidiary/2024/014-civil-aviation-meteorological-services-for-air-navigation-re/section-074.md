@@ -1,0 +1,6 @@
+74. Reports of violation
+(1) Any person who knows of a violation of the Act, or any Regulations, rules or
+orders issued there under, shall report the violation to the Authority.
+
+(2) The Authority may determine the nature and type of investigation or
+enforcement action that need to be taken.
