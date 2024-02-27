@@ -1,0 +1,16 @@
+25. Procedures for a pilot-in-command intercepting a distress transmission.
+Whenever a distress transmission is intercepted by a pilot-in-command of an aircraft, the pilot
+shall, if feasible—
+(a)
+acknowledge the distress transmission;
+
+(b)
+record the position of the craft in distress if given;
+(c)
+take a bearing on the transmission;
+(d)
+inform the appropriate rescue coordination centre or air traffic services unit of the
+distress transmission, giving all available information; and
+(e)
+at the discretion of the pilot while awaiting instructions, proceed to the position
+given in the transmission.
