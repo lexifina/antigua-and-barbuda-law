@@ -1,0 +1,2 @@
+13. Transfer of certificate
+A certificate issued under these Regulations shall not be transferrable.
