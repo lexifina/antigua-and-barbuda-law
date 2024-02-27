@@ -1,0 +1,6 @@
+57. Display of data link messages
+(1) Ground and airborne systems shall allow for messages to be appropriately
+displayed, printed when required and shall be stored in a manner that permits
+timely and convenient retrieval.
+(2) The English language shall be displayed as a minimum whenever textual
+presentation is required.

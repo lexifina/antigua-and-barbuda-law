@@ -1,0 +1,19 @@
+43. Composition of flight regularity messages
+
+The flight regularity messages shall comprise—
+
+(a)
+The messages regarding the operation or maintenance of facilities essential for
+the safety or regularity of aircraft operation;
+(b)
+messages concerning the servicing of aircraft;
+(c)
+instructions to aircraft operating agency representatives concerning changes in
+requirements for passengers and crew caused by unavoidable deviations from
+normal operating schedules;
+(d)
+messages concerning non-routine landings to be made by an aircraft;
+(e)
+messages concerning aircraft parts and materials urgently required; and
+(f)
+messages concerning changes in aircraft operating schedules.

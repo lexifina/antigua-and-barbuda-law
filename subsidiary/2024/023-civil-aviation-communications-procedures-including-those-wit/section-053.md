@@ -1,0 +1,26 @@
+53. Frequencies and schedules
+(1) A broadcast station shall make broadcasts on specified frequencies at specified
+times and the schedules and frequencies of all broadcasts shall be made public
+in the appropriate documents.
+(2) Where the broadcast station makes a change in frequencies or times, the change
+shall—
+
+(a) be made public by NOTAM at least two weeks before the change; and
+(b) be announced on all regular broadcasts for 48 hours preceding the change
+and shall be transmitted once at the beginning and once at the end of each
+broadcast, where practicable.
+(3) Scheduled broadcasts other than sequential collective type broadcasts, shall be
+started at the scheduled time by the general call.
+(4) A short notice shall be transmitted at the scheduled time, advising recipients to
+“stand by” and stating the approximate number of minutes of delay where a
+broadcast is to be delayed.
+(5) The broadcast shall not be started until the end of the standby period as stated
+in subregulation (4).
+(6) The transmission shall be terminated by each station promptly at the end of the
+allotted time period whether or not transmission of all material has been
+completed, where broadcasts are conducted on a time allotment basis.
+(7) In sequential collective type broadcasts, each station shall be ready to
+commence its broadcasts at the designated time and where, for any reason, a
+station does not commence its broadcast at the designated time, the station
+immediately following in sequence shall wait and commence its broadcast at
+its own designated time.
