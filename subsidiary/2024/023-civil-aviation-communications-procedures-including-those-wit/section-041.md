@@ -1,0 +1,13 @@
+41. Composition of flight safety messages
+
+The flight safety messages shall comprise—
+(a)
+movement and control messages;
+(b)
+messages originated by an aircraft operating agency or by an aircraft, of immediate
+concern to an aircraft in flight;
+(c)
+meteorological advice of immediate concern to an aircraft in flight or about to
+depart; or
+(d)
+other messages concerning aircraft in flight or about to depart.
