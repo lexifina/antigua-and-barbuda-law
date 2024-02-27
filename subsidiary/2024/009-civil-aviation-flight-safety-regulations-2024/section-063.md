@@ -1,0 +1,3 @@
+63. Application of Part 11 of the Schedule
+Subject to the provisions of this Chapter, the provisions of Part 11 of the Schedule apply to aerial
+work within Antigua and Barbuda
