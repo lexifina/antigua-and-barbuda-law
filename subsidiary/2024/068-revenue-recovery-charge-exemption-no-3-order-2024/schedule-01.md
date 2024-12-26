@@ -1,0 +1,12 @@
+SCHEDULE
+PERSONS ENGAGED IN MANUFACTURING THAT ARE EXEMPTED FROM THE
+PAYMENT OF THE REVENUE RECOVERY CHARGE UNDER THE
+MANUFACTURERS’ INCENTIVES.
+
+TCF (Antigua) Ltd
+
+Made the 24th day of December, 2024
+
+Hon. Gaston A. Browne,
+Prime Minister and Minister of Finance and
+Corporate Governance.
