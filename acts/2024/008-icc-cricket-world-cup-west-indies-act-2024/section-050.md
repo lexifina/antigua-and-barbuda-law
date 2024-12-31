@@ -1,0 +1,2 @@
+50. Act to bind the State
+This Act binds the State.
