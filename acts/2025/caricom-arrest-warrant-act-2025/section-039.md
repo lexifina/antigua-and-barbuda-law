@@ -1,0 +1,2 @@
+39. Amendment of Schedules
+The Minister may by order amend the Schedules to this Act.
