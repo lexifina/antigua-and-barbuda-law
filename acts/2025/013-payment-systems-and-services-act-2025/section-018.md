@@ -1,0 +1,2 @@
+18. Licence non- transferable
+A licence is not transferable.
