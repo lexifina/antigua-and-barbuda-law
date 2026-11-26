@@ -31,7 +31,7 @@ def numkey(n):
     return (int(m.group(1)), m.group(2))
 
 
-SEC = re.compile(r"^(\d{1,3}[A-Z]{0,2})\s?\.\s*(?:[-â€”â€“]+\s*)?(?=[(A-Z\"'â€œâ€˜\d*])", re.M)
+SEC = re.compile(r"^((?:\d{1,3}|\d \d{1,2}|\d\d \d)[A-Z]{0,2})\s?\.\s*(?:[-—–]+\s*)?(?=[(A-Z\"'“‘\d*])", re.M)
 SCHED = re.compile(r"^[^\n]{0,20}?\b(?:(?:FIRST|SECOND|THIRD|FOURTH|FIFTH|SIXTH|SEVENTH|EIGHTH|NINTH|TENTH)\s+)?SCHEDULE(?:\s+[0-9IVX]+)?"
                    r"(?:\s+TO\s+THE\s+[A-Za-z ]+)?\s*\.?\s*$", re.M)
 
@@ -45,12 +45,19 @@ def split_sections(text, constitution=False):
     for s in starts:
         seq, last = [ms[s]], numkey("1")
         for m in ms[s + 1:]:
-            k = numkey(m.group(1))
+            k = numkey(m.group(1).replace(" ", ""))
             if k > last and k[0] <= last[0] + 3:
                 seq.append(m); last = k
         cands.append(seq)
     top = max(len(c) for c in cands)
-    seq = max((c for c in cands if len(c) >= 0.6 * top), key=lambda c: (c[-1].start() - c[0].start(), len(c)))
+
+    def body(c):
+        # sections of real length: an arrangement of sections gives one-line entries
+        ends = [m.start() for m in c[1:]] + [len(text)]
+        return sum(1 for m, e in zip(c, ends) if e - m.start() >= 120)
+
+    seq = max((c for c in cands if len(c) >= 0.6 * top),
+              key=lambda c: (body(c), c[-1].start() - c[0].start(), len(c)))
     if len(seq) < 2:
         return None
     files = []
@@ -64,7 +71,7 @@ def split_sections(text, constitution=False):
     seen = set()
     for i, m in enumerate(seq):
         e = seq[i + 1].start() if i + 1 < len(seq) else end_body
-        n = m.group(1)
+        n = m.group(1).replace(" ", "")
         name = f"section-{int(re.match(r'[0-9]+', n).group()):03d}{re.sub(r'^[0-9]+', '', n).lower()}.md"
         if name in seen:
             return None
@@ -155,7 +162,7 @@ def ident(url, title):
     return ("act" if is_act else "si"), None, None, None
 
 
-HEAD = re.compile(r"^(?:LAWS OF ANTIGUA AND BARBUDA|\d{1,4}|[-â€“â€”. ]*\d{1,4}[-â€“â€”. ]*|\(?CAP\.?\s*\d+[A-Z]?\)?\.?)$", re.I)
+HEAD = re.compile(r"^(?:LAWS OF ANTIGUA AND BARBUDA|\d{1,4}|[-–—. ]*\d{1,4}[-–—. ]*|\(?CAP\.?\s*\d+[A-Z]?\)?\.?)$", re.I)
 
 
 def clean_pdf_text(fn):
