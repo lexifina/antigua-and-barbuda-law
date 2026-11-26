@@ -16,6 +16,7 @@ MONTHS = {m: i for i, m in enumerate(["january", "february", "march", "april", "
 MONTHS.update({m[:3]: i for m, i in list(MONTHS.items())}); MONTHS["sept"] = 9
 HELD = []
 CAPNAME = {}
+LIMIT = None
 EMAIL = "antigua-and-barbuda-law@lexifina.com"
 
 
@@ -235,7 +236,10 @@ def plan(have, used_dirs):
         key = ("cap", cap) if kind == "cap" else ("capsub", cap, slug(short_title(title, kind))) if kind == "capsub" \
             else (kind, year, num) if num else ("sha", r["sha256"])
         groups[key].append((url, r, title, kind, num, year, cap))
-    for key, items in groups.items():
+    pri = {"cap": 1, "capsub": 2, "act": 3}
+    made = 0
+    for key, items in sorted(groups.items(), key=lambda kv: (0 if kv[0] == ("cap", "023") else pri.get(kv[0][0], 4),
+                                                             min(i[1]["id"] for i in kv[1]))):
         items.sort(key=lambda x: (x[1].get("text_chars") or 0, x[1]["id"]), reverse=True)
         seen_sha = set()
         if key[0] != "cap":
@@ -255,8 +259,12 @@ def plan(have, used_dirs):
                 HELD.append((url, title, f"no text layer ({r.get('pages')} pages, {r.get('text_chars')} characters): page scans, not OCRed")); continue
             if (r.get("word_q") or 0) < 0.8:
                 HELD.append((url, title, f"text layer unreadable (word score {r.get('word_q')})")); continue
-            rows.append(make_row(url, r, title, kind, num, year, cap, used_dirs))
-    return [x for x in rows if x]
+            if LIMIT and made >= LIMIT:
+                continue
+            row = make_row(url, r, title, kind, num, year, cap, used_dirs)
+            if row:
+                rows.append(row); made += 1
+    return rows
 
 
 def make_row(url, r, title, kind, num, year, cap, used_dirs):
@@ -345,7 +353,9 @@ def make_row(url, r, title, kind, num, year, cap, used_dirs):
 
 def main():
     repo = sys.argv[1]
+    global LIMIT
     limit = int(sys.argv[sys.argv.index("--limit") + 1]) if "--limit" in sys.argv else None
+    LIMIT = limit
     have = done_sources(repo)
     ls = subprocess.run(["git", "-C", repo, "ls-tree", "-d", "--name-only", "-r", "main"], capture_output=True, text=True).stdout
     used = set(ls.split())
