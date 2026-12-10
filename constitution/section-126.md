@@ -1,0 +1,17 @@
+126. (1) Where any person has vacated any office Reappointments
+and concurrent
+established by this Constitution or any office of Minister appointments.
+established under this Constitution, he may, if qualified,
+again be appointed or elected to that office in accordance
+with the provisions of this Constitution.
+(2) Where this Constitution vests in any person or
+authority the power to make any appointment to any office,
+a person may be appointed to that office, notwithstanding
+that some other person may be holding that office, when
+that other person is on leave of absence pending the relin-
+quishment of that office; and where two or more persons
+are holding the same offlce by reason of an appointment made
+in pursuance of this subsection, then, for the purposes of
+any function conferred upon the holder of that office, the
+person last appointed shall be deemed to be the sole holder
+of the office.
