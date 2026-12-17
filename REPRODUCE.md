@@ -2,7 +2,9 @@
 
 Rebuilt on 26 November 2026 into the type/year layout described in [`STRUCTURE.md`](STRUCTURE.md). The history
 before commit `529f198` (nine acts in flat folders, built from a corpus file by `tools/build.py`) is kept as it was
-published; `529f198` removed those folders, and everything after it is appended by `tools/ab_build.py`.
+published; `529f198` removed those folders, and everything after it is appended by `tools/ab_build.py`. Two more
+flat act folders from that corpus stayed at the top level until 17 December 2026, when they moved to `acts/2013/electronic-evidence-act/`
+and `acts/2025/constitution-schedule-3/` (`data/paths.json`).
 
 ## Source
 

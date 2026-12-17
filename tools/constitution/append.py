@@ -11,7 +11,7 @@ What it does:
      Schedule 3 to the Constitution and replaces it with new oaths of allegiance, office and secrecy: allegiance
      to the State of Antigua and Barbuda, its Constitution and laws, in place of the Crown;
    - S.I. No. 1 of 2026, the Act's Date of Commencement Order (made 8 January 2026), which appoints 1 January 2026.
-2. Takes the new Schedule 3 from the repository's own copy of the Act (constitution-schedule-3/schedule-01.md,
+2. Takes the new Schedule 3 from the repository's own copy of the Act (acts/2025/constitution-schedule-3/schedule-01.md,
    built from the same PDF's text layer by tools/ab_build.py), drops the PDF's running page header and blank lines,
    and checks that, after whitespace normalisation, it equals the Act's PDF text (pdftotext).
 3. In constitution/schedule-02.md, which holds Schedule 3 followed by the transitional provisions, replaces the
@@ -39,7 +39,7 @@ SOURCES = {
     'act-22-2025.pdf': (ACT_URL, 'f41be893052501c8580a55fae2400704015c8f2af575bcf2761fda4a0c5b295c'),
     'sro-1-2026.pdf': (SRO_URL, 'fa8ebf6d99f767dee9d291540027ec86f42f4c90874d965e321b7c9d2899adf1'),
 }
-ACT_COPY = 'constitution-schedule-3/schedule-01.md'
+ACT_COPY = 'acts/2025/constitution-schedule-3/schedule-01.md'
 TARGET = 'constitution/schedule-02.md'
 COMMITTER = ('Lexifina', 'antigua-and-barbuda-law@lexifina.com')
 AUTHOR = ('Act No. 22 of 2025', 'act-22-of-2025@laws-gov-ag.invalid')

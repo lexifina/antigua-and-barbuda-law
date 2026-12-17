@@ -9,7 +9,9 @@ revised-laws/cap-NNN-<slug>/          A chapter of the Revised Edition of the La
                                       (Cap. 1 to Cap. 4xx), one file per section
 revised-laws/cap-NNN-<slug>/subsidiary/<slug>/
                                       Subsidiary legislation printed under that chapter in the Revised Edition
-acts/<year>/<NNN>-<slug>/             An Act of Parliament as enacted: Act No. NNN of <year>
+acts/<year>/<NNN>-<slug>/             An Act of Parliament as enacted: Act No. NNN of <year>; <slug>/ alone where
+                                      the folder name carries no number
+                                      (acts/2013/electronic-evidence-act/, acts/2025/constitution-schedule-3/)
 subsidiary/<year>/<NNN>-<slug>/       A statutory instrument (order, regulations, rules, notice, proclamation,
                                       resolution): S.I. No. NNN of <year>; <slug>/ alone where the number is not known
 ```
@@ -34,6 +36,15 @@ credited to `Revised Edition of the Laws 1992` and dated 1 January 1992 (a place
 
 Instruments with no text layer (page scans only), with no date, or duplicated uploads are not committed; they are
 listed with the reason in `data/held.json`.
+
+## Layout changes
+
+On 17 December 2026 the last two law folders at the top of the repository moved into `acts/`, beside the
+other Acts of their year: `electronic-evidence-act/` (Act No. 11 of 2013) to `acts/2013/electronic-evidence-act/`
+and `constitution-schedule-3/` (Act No. 22 of 2025, which replaces Schedule 3 of the Constitution) to
+`acts/2025/constitution-schedule-3/`. The move is one commit of pure renames (`Kind: documentation`); commits before
+it hold the two Acts at their old paths. `data/paths.json` maps each old folder (the act id) to its folder now;
+`tools/on.py` reads a law by either name and follows its history across the move.
 
 ## Corpus
 
